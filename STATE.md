@@ -1,23 +1,19 @@
 # Gophair · Research checkpoint
 
-Current = F05
+Current = R01.L1
 
 ## Last completed
 
-The maintainer reported independent review passed for F03. X01 now includes R08 in [the queue](QUEUE.tsv) and [synthesis](SYNTHESIS.md) for admission and permission evidence.
+The maintainer accepted [F04](notes/F04.md) after independent review. Its clarified schedule fixes 500 eligible student-minutes for normal, eligible reconnect and unauthorized removal scenarios, and 495 for authorized removal at second 300. Noor’s proposed extra invitation tests a delayed acceptance. The other two speaking turns remain. Replay offsets are independent of calibrated performance limits.
 
-[F04](notes/F04.md) records the fixture C comparison manifest for independent review. All removal timing starts at the moderator’s first submission. Conflicts, retries and reconciliation stay on the clock. Track the owner’s decision, router enforcement, publisher exclusion and total latency. Report classroom interruption and possible exposure separately from demonstrated decryption. Preserve failed eligible attempts and correct denials in different counts.
-
-LiveKit documents that removal alone leaves existing self-hosted tokens valid. The pinned load-test receiver counts packets and payload bytes. Equivalent access enforcement and actual rendered quality need separate evidence. See [D005–D006](DECISIONS.md).
-
-The comparison method is recorded. Numerical limits remain provisional. No benchmark ran. Candidate build, matching privacy controls, device budgets, exact inputs, clock bounds, calibration and prices remain open. No paid testing or engine work is authorized.
+[F05](notes/F05.md) is complete and awaits independent review. The foundations support beginning Level 1 research. No earlier note required reopening. See [D007–D008](DECISIONS.md) and [synthesis](SYNTHESIS.md). Safety can require interrupting a lesson. Matching device-specific enforcement and client costs can change an economic comparison. Shared credentials, isolated publishers, equivalent reference behavior, the X02 quality margin and calibration remain unresolved. No experiment ran or stack was selected.
 
 ## One question for the next session
 
-After independent review of F04, which shared assumptions survive scrutiny across the four foundation notes?
+After F05 review, what must a browser do for a student to receive a privately shared screen with the instructor’s consent and see the correct edit?
 
-Read [MAP](MAP.md), [F01](notes/F01.md), [F02](notes/F02.md), [F03](notes/F03.md) and [F04](notes/F04.md). Use the [note template](templates/NOTE.md) for the F05 foundation review.
+Read [R01.L1](tracks/R01.md#r01l1), [F02](notes/F02.md), the [F05 review](notes/F05.md) and relevant [study](references/Gophair_Research_Plan.md) sections 3, 6, 9 and 13. Use primary standards and the [note template](templates/NOTE.md) to trace one success and one failure.
 
 ## Exit condition
 
-Record agreed constraints, unresolved scope and the first two conflicting requirements with their evidence. Reopen the earliest invalidated note if necessary. Stop at the foundation review.
+Define the browser and transport terms. Diagram screen consent, codecs, encoded transforms, packetization, ICE and optional TURN through verified output. Separate documented behavior from actual browser support. Stop after R01.L1. Remain in research mode.

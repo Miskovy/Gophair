@@ -32,6 +32,18 @@ Freeze the request clock, separate P, D and K evidence from D005, scheduled atte
 
 Keep D002’s numbers provisional. F04 proposes a stronger evidentiary bar for claiming at least 15% savings than a positive interval and a 15% estimate. Revisit before evaluation using separate calibration data, or if X01 cannot verify membership, X02 cannot match delivered quality and cost, or the self-hosted reference lacks equivalent admission enforcement. No expenditure or product choice approved.
 
+## D007 · F04 methodology accepted · 15 December 2026
+
+The maintainer accepted [F04](notes/F04.md) after independent review, including privacy parity, separate calibration, all six removal measures and D006’s stronger interval requirement. To claim at least a given saving, the lower confidence bound must reach it. The target itself remains provisional. This replaces the weaker study §14 interpretation that a positive interval plus a point estimate at the target suffices.
+
+For X01 and X02 the independent script fixes scheduled student-minutes at 500 for normal, eligible reconnect and unauthorized removal runs, and 495 for authorized removal at the start of minute six. Observed connections would let a system erase failures. F04 v1.1 proposes an additional invitation for Noor with a delayed acceptance. It preserves the two speaking turns. Those offsets are replay inputs. Revisit the script if it misses the intended races, retaining every attempt.
+
+## D008 · Shared foundation review · 15 December 2026
+
+[F05](notes/F05.md) recommends beginning Level 1 across all nine tracks after independent review. Waiting for calibrated prices and a selected implementation would delay the work needed to identify comparable systems. The counterexamples and source checks support defining research questions now. They cannot establish feasibility, a cost advantage or product readiness.
+
+X01 must preserve verified exclusion even if safe suspension interrupts the lesson. X02 must charge that interruption and the cost of equivalent enforcement. Keep the no-loss check visible until an explicit quality margin is settled. X03 requires a distinct consented production boundary. Reopen the earliest affected note on contradictory evidence as described in F05. This recommendation remains pending review.
+
 ## Adding a decision
 
 Give each entry an ID, date, scope, status, linked note, alternatives, evidence, rationale, tradeoff, impact on other tracks and condition to revisit. Attribute user decisions separately from proposals. If replaced, keep the old entry and add the successor’s ID.

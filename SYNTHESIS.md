@@ -18,6 +18,14 @@ The table is a list of unresolved questions. Update a row with links to actual n
 - **X01.** [F04](notes/F04.md) uses R08’s original request ID, admission and revision history. Measure permission revocation, delivery cutoff, cryptographic exclusion and total removal from the first submission through retries. Pair potential exposure with actual frame and decryption evidence. Missing sender evidence precludes a pass. Self-hosted token invalidation and equivalent admission checks need verification.
 - **X02.** Use the same request timeline to measure interruption, recovery and student-seconds lost. Keep separate schedules for the steady class and the removal case. Track security failures, availability losses and correct denials independently. Require privacy parity and matched client costs before interpreting savings. [D006](DECISIONS.md) leaves numerical limits open for calibration.
 
+### F05 · Foundation review
+
+[F05](notes/F05.md) recommends Level 1 research only, pending independent review. The maintainer accepted the [F04 method](notes/F04.md), recorded in [D007](DECISIONS.md). Numerical limits and the proposed race timings have different roles.
+
+- **X01 and X02 · Safe exclusion versus uninterrupted speech.** Keep access cutoff (P and D) distinct from K. A pause request cannot prove a sender stopped. Include all six measurements and charge lost eligible time. Record the ordering actually observed. A delayed acceptance rejected after reconnect cannot by itself prove expiry enforcement.
+- **X02 · Comparable protection versus cost savings.** Retain 500 scheduled student-minutes for normal, eligible reconnect and unauthorized removal scenarios. Only the authorized minute-six removal has 495. A cheaper stack with weaker admission enforcement or shifted client work cannot win on that basis. Preserve X02’s no-loss check alongside the provisional margin until calibration and explicit resolution.
+- **X03 · Scope.** A separate produced event needs explicit opt-in and a list of plaintext recipients. No classroom result authorizes or predicts that transition.
+
 ## S01 · Final review
 
 Use [the report template](templates/REPORT.md). Every main recommendation needs at least one traceable note. Include deferrals and contradictions. A design that wins in isolation must survive the joint review or be revised. Prioritize the stated privacy boundary and usable quality over a local performance improvement.
