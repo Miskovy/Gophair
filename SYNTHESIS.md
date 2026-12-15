@@ -8,6 +8,11 @@ The table is a list of unresolved questions. Update a row with links to actual n
 | X02 | R03, R04, R05, R06, R08 | A router can look cheaper by sending less useful video or shifting CPU to the instructor. [F02](notes/F02.md) also identifies a key distribution mismatch. | Count clients, relays, failed joins and recovery per usable hour. Check who can derive frame keys in each configuration. Report server-held key cases separately from strict private results. |
 | X03 | R01, R02, R06, R07, R08, R09 | A recording worker or stage transition may change who can see content. | Explicit policy, opt-in flow, handoff timeline, failure behavior and a list of plaintext recipients. |
 
+### F03 · Reconnect and removal
+
+- **X01.** [F03](notes/F03.md) adds three observations to the [F02](notes/F02.md) join trace. Correlate the R08 permission decision, last router confirmation and last safe sender transition. Check the excluded device against fresh encrypted frames independently of delivery. A pause request or an epoch number alone leaves safety unresolved. [D005](DECISIONS.md) is proposed and untested.
+- **X02.** Keep a failed eligible reconnect in the workload. Separately record a correct denial after removal. Predeclare the intended attendance interval for each case. Count client work, speech gaps, refresh traffic and time lost by other students during suspension. Keep privacy failures visible even if the remaining lesson is cheaper.
+
 ## S01 · Final review
 
 Use [the report template](templates/REPORT.md). Every main recommendation needs at least one traceable note. Include deferrals and contradictions. A design that wins in isolation must survive the joint review or be revised. Prioritize the stated privacy boundary and usable quality over a local performance improvement.

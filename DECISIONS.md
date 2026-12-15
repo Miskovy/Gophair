@@ -18,6 +18,12 @@ Proposed research rule from [F02](notes/F02.md). Track admission, secure transpo
 
 For R01, R02, R08, R09 and X01, correlate the same device and session across those observations without logging secrets. This adds client instrumentation and privacy costs. Keep configurations that expose frame keys to the application server separate in X02. Revisit the observations if a controlled output check shows a simpler reliable proxy. No cryptographic stack selected.
 
+## D005 · Private removal evidence · 15 December 2026
+
+Proposed research rule from [F03](notes/F03.md), extending D004. For one device admission across replacement connections, report access cutoff after the room owner revokes permission and every affected router confirms enforcement. Separately report future media exclusion after verified removal from the group and a safe switch or verified stop for every potential publisher. Require both before declaring completion. Request a pause on uncertainty and distinguish requested from confirmed suspension.
+
+Using one disconnect event or one MLS Commit would be simpler. RFC 8445 §9 permits traffic during a restart, RFC 9420 §14 covers competing changes, and DAVE documents a delay between membership and sender transitions. A conservative pause can cost speech and usable minutes. R02, R03, R05, R08 and R09 should test stale commands, queued packets and isolated publishers together in X01. Revisit if device binding or sender evidence cannot be verified, or a simpler approach demonstrates equivalent exclusion under those failures.
+
 ## Adding a decision
 
 Give each entry an ID, date, scope, status, linked note, alternatives, evidence, rationale, tradeoff, impact on other tracks and condition to revisit. Attribute user decisions separately from proposals. If replaced, keep the old entry and add the successor’s ID.
