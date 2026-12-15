@@ -1,19 +1,23 @@
 # Gophair · Research checkpoint
 
-Current = F04
+Current = F05
 
 ## Last completed
 
-[F03](notes/F03.md) traces Noor’s reconnect during a speaker invitation and device removal. The proposed rule in [D005](DECISIONS.md) separates the room permission decision, actual router enforcement and protection of future frames. A stale publisher might still encrypt for the old group. Discord’s DAVE describes such a transition. RFC 9420 §14 covers competing Commits. Pinned LiveKit and OpenMLS code illustrates separate session and group state changes.
+The maintainer reported independent review passed for F03. X01 now includes R08 in [the queue](QUEUE.tsv) and [synthesis](SYNTHESIS.md) for admission and permission evidence.
 
-This is a research trace. No experiment ran. The device binding, proof of sender switching, assumptions about lease expiry, exposure during a partition and cost of a pause remain open. See [X01 and X02](SYNTHESIS.md). No production stack selected.
+[F04](notes/F04.md) records the fixture C comparison manifest for independent review. All removal timing starts at the moderator’s first submission. Conflicts, retries and reconciliation stay on the clock. Track the owner’s decision, router enforcement, publisher exclusion and total latency. Report classroom interruption and possible exposure separately from demonstrated decryption. Preserve failed eligible attempts and correct denials in different counts.
+
+LiveKit documents that removal alone leaves existing self-hosted tokens valid. The pinned load-test receiver counts packets and payload bytes. Equivalent access enforcement and actual rendered quality need separate evidence. See [D005–D006](DECISIONS.md).
+
+The comparison method is recorded. Numerical limits remain provisional. No benchmark ran. Candidate build, matching privacy controls, device budgets, exact inputs, clock bounds, calibration and prices remain open. No paid testing or engine work is authorized.
 
 ## One question for the next session
 
-What comparison rules would let us tell whether a cheaper private class still gives students the same usable lesson?
+After independent review of F04, which shared assumptions survive scrutiny across the four foundation notes?
 
-Read [the assigned study](references/Gophair_Research_Plan.md) §§12–14, [F01](notes/F01.md), [F02](notes/F02.md) and [F03](notes/F03.md). Write the F04 comparison manifest in notes/F04.md using the [note template](templates/NOTE.md).
+Read [MAP](MAP.md), [F01](notes/F01.md), [F02](notes/F02.md), [F03](notes/F03.md) and [F04](notes/F04.md). Use the [note template](templates/NOTE.md) for the F05 foundation review.
 
 ## Exit condition
 
-Specify target builds, synthetic clips, workload, network, client and server budgets, privacy parity, cost accounting, pass criteria and uncertainty rules. Distinguish eligible reconnect failures from intentional denials. Mark unknowns and spending limits explicitly. No paid testing is authorized. Stop after the manifest.
+Record agreed constraints, unresolved scope and the first two conflicting requirements with their evidence. Reopen the earliest invalidated note if necessary. Stop at the foundation review.

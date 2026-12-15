@@ -24,6 +24,14 @@ Proposed research rule from [F03](notes/F03.md), extending D004. For one device 
 
 Using one disconnect event or one MLS Commit would be simpler. RFC 8445 §9 permits traffic during a restart, RFC 9420 §14 covers competing changes, and DAVE documents a delay between membership and sender transitions. A conservative pause can cost speech and usable minutes. R02, R03, R05, R08 and R09 should test stale commands, queued packets and isolated publishers together in X01. Revisit if device binding or sender evidence cannot be verified, or a simpler approach demonstrates equivalent exclusion under those failures.
 
+## D006 · Comparison rules · 15 December 2026
+
+The maintainer reported that F03 passed independent review and requested R08 in both X01 dependency lists. Its admission record ties the removal to the right device. The maintainer also requested six measures starting at the original moderator submission, including conflicts, retries and reconciliation. [F04](notes/F04.md) defines their evidence and calculations for review.
+
+Freeze the request clock, separate P, D and K evidence from D005, scheduled attendance and outcome categories for research. A successful retry alone hides waiting time. Counting connected participants alone hides failed eligible returns. Preserve exposure observations separately from interruption and confirmed security failures. The extra endpoint and router observations cost instrumentation time and require clock calibration.
+
+Keep D002’s numbers provisional. F04 proposes a stronger evidentiary bar for claiming at least 15% savings than a positive interval and a 15% estimate. Revisit before evaluation using separate calibration data, or if X01 cannot verify membership, X02 cannot match delivered quality and cost, or the self-hosted reference lacks equivalent admission enforcement. No expenditure or product choice approved.
+
 ## Adding a decision
 
 Give each entry an ID, date, scope, status, linked note, alternatives, evidence, rationale, tradeoff, impact on other tracks and condition to revisit. Attribute user decisions separately from proposals. If replaced, keep the old entry and add the successor’s ID.

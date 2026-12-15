@@ -4,7 +4,7 @@ The table is a list of unresolved questions. Update a row with links to actual n
 
 | Review | Tracks | Conflict to resolve | Joint acceptance evidence |
 | --- | --- | --- | --- |
-| X01 | R01, R02, R03, R05, R09 | [F02](notes/F02.md) separates admission, transport, key availability and playout. An early screen refresh may be unusable. A removed device must remain excluded. | Use R08’s admission record to verify the device bound to the group credential. Trace key changes, first authenticated audio, speech output, [first readable line](references/EXAMPLE.md), sender bytes and speech gaps through join and removal. |
+| X01 | R01, R02, R03, R05, R08, R09 | [F02](notes/F02.md) separates admission, transport, key availability and playout. An early screen refresh may be unusable. A removed device must remain excluded. | Use R08’s admission record to verify the device bound to the group credential. Trace key changes, first authenticated audio, speech output, [first readable line](references/EXAMPLE.md), sender bytes and speech gaps through join and removal. |
 | X02 | R03, R04, R05, R06, R08 | A router can look cheaper by sending less useful video or shifting CPU to the instructor. [F02](notes/F02.md) also identifies a key distribution mismatch. | Count clients, relays, failed joins and recovery per usable hour. Check who can derive frame keys in each configuration. Report server-held key cases separately from strict private results. |
 | X03 | R01, R02, R06, R07, R08, R09 | A recording worker or stage transition may change who can see content. | Explicit policy, opt-in flow, handoff timeline, failure behavior and a list of plaintext recipients. |
 
@@ -12,6 +12,11 @@ The table is a list of unresolved questions. Update a row with links to actual n
 
 - **X01.** [F03](notes/F03.md) adds three observations to the [F02](notes/F02.md) join trace. Correlate the R08 permission decision, last router confirmation and last safe sender transition. Check the excluded device against fresh encrypted frames independently of delivery. A pause request or an epoch number alone leaves safety unresolved. [D005](DECISIONS.md) is proposed and untested.
 - **X02.** Keep a failed eligible reconnect in the workload. Separately record a correct denial after removal. Predeclare the intended attendance interval for each case. Count client work, speech gaps, refresh traffic and time lost by other students during suspension. Keep privacy failures visible even if the remaining lesson is cheaper.
+
+### F04 · Comparison rules
+
+- **X01.** [F04](notes/F04.md) uses R08’s original request ID, admission and revision history. Measure permission revocation, delivery cutoff, cryptographic exclusion and total removal from the first submission through retries. Pair potential exposure with actual frame and decryption evidence. Missing sender evidence precludes a pass. Self-hosted token invalidation and equivalent admission checks need verification.
+- **X02.** Use the same request timeline to measure interruption, recovery and student-seconds lost. Keep separate schedules for the steady class and the removal case. Track security failures, availability losses and correct denials independently. Require privacy parity and matched client costs before interpreting savings. [D006](DECISIONS.md) leaves numerical limits open for calibration.
 
 ## S01 · Final review
 

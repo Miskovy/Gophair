@@ -49,7 +49,7 @@ R05.L5	Decide · Recovery and congestion	tracks/R05.md	A bounded recovery policy
 R08.L5	Decide · Room state and operations	tracks/R08.md	Boundary between the Go package, service and Softiq. Include rollout and rollback behavior
 R06.L5	Decide · Scale and geography	tracks/R06.md	A capacity envelope and a trigger for adding relays, including the case for staying on one node
 R07.L5	Decide · Broadcast and recording	tracks/R07.md	An explicit produced-event profile with recorder permissions, cost crossover and no private fallback
-X01	A secure join under load	SYNTHESIS.md	Combine R01, R02, R03, R05 and R09. Trace a burst of joins and one removal through the same encrypted room. Confirm the first readable frame, key-change safety and room rights together.
+X01	A secure join under load	SYNTHESIS.md	Combine R01, R02, R03, R05, R08 and R09. Trace a burst of joins and one removal through the same encrypted room. Confirm the first readable frame, key-change safety and room rights together.
 X02	An affordable, usable lesson	SYNTHESIS.md	Combine R03, R04, R05, R06 and R08. Recompute fixture C with all dependencies and a failed reconnect. Reject a cheaper result that loses usable minutes.
 X03	A safe broadcast handoff	SYNTHESIS.md	Combine R01, R02, R06, R07, R08 and R09. Resolve recording rights, consent, provider failure, stage delay and an unsupported device. No silent downgrade.
 S01	Final synthesis and go/no-go	SYNTHESIS.md	Join all nine L5 conclusions and X01–X03. Write the final research report using the report template. Record a scoped build, reuse or defer decision with a validation backlog.
