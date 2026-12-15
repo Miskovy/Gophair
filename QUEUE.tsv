@@ -1,0 +1,55 @@
+ID	Question	Brief	Deliverable
+F01	Choose a representative workload	references/Gophair_Research_Plan.md	One fixture, outcome metric, baseline and false-win example.
+F02	Follow a private join to first audio	references/EXAMPLE.md	Sequence diagram, trust table and failures for a forwarded link and an unsupported client.
+F03	Reconcile reconnects and removal	notes/F01.md	Trace a reconnect during a role change. Separate permission cutoff from key exclusion and identify what to do when either fails.
+F04	Freeze the comparison rules	references/Gophair_Research_Plan.md	A manifest with target builds, input clips, network, cost and pass criteria. Mark unknowns explicitly. Include privacy parity and spend limits.
+F05	Review the shared foundation	MAP.md	Challenge assumptions in F01–F04. Record agreed constraints, unresolved scope and the first two conflicting requirements.
+R01.L1	Explain · Browser and transport	tracks/R01.md	WebRTC encoded transforms, ICE and TURN, screen consent, codecs and packetization
+R02.L1	Explain · Membership and encryption	tracks/R02.md	DTLS-SRTP, SFrame, MLS, device identity, epoch transitions and metadata visibility
+R09.L1	Explain · Access and content protection	tracks/R09.md	Account, device, membership, playback and visible redistribution as distinct risks
+R04.L1	Explain · Classroom quality	tracks/R04.md	Simulcast, scalable coding, content hints, viewport and student-minute scoring
+R03.L1	Explain · Go media router	tracks/R03.md	RTP, RTCP, packet ownership, independent outgoing state and backpressure
+R05.L1	Explain · Recovery and congestion	tracks/R05.md	Feedback, keyframe requests, retransmission, loss bursts and decoding deadlines
+R08.L1	Explain · Room state and operations	tracks/R08.md	Command ordering, permissions, reconnect generations, replay, attendance, overload and shutdown
+R06.L1	Explain · Scale and geography	tracks/R06.md	Single-room saturation, multi-room scaling, regional replication, ownership terms and failure isolation
+R07.L1	Explain · Broadcast and recording	tracks/R07.md	HLS segments, WebRTC stage, playback delay, codec compatibility, recording and trust boundaries
+R01.L2	Trace · Browser and transport	tracks/R01.md	Pion transport and the LiveKit web SDK. Separate native browser responsibilities from server behavior
+R02.L2	Trace · Membership and encryption	tracks/R02.md	Discord DAVE and LiveKit key management. Contrast documented trust assumptions and pin public code where available
+R09.L2	Trace · Access and content protection	tracks/R09.md	Compare grant revocation and signed playback controls in their intended settings. Identify where a watermark can be applied
+R04.L2	Trace · Classroom quality	tracks/R04.md	Compare LiveKit adaptive subscription behavior and the Signal forwarding design. Establish what existing tuning already achieves
+R03.L2	Trace · Go media router	tracks/R03.md	Trace packet lifetime in two pinned SFUs such as LiveKit and inLive. Identify where Pion owns or recycles buffers
+R05.L2	Trace · Recovery and congestion	tracks/R05.md	Trace Pion and LiveKit packet repair. Treat the Tambur paper as a separate research alternative
+R08.L2	Trace · Room state and operations	tracks/R08.md	Compare inLive or Ion embedding with LiveKit server lifecycle and webhook delivery
+R06.L2	Trace · Scale and geography	tracks/R06.md	Compare mediasoup router piping and Jitsi cascading with the single-node room baseline
+R07.L2	Trace · Broadcast and recording	tracks/R07.md	MediaMTX packaging and LiveKit Egress. Use 100ms as a role-handoff reference
+R01.L3	Design · Browser and transport	tracks/R01.md	Opus audio plus VP8 versus H.264 screen video across two browser engine families, directly and through TURN
+R02.L3	Design · Membership and encryption	tracks/R02.md	New join, verified removal, concurrent joins, delayed messages and an offline device returning under a new epoch
+R09.L3	Design · Access and content protection	tracks/R09.md	Use synthetic accounts to verify lease handoff, expiry and revocation. Evaluate optional marks with consented test material
+R04.L3	Design · Classroom quality	tracks/R04.md	Tuned reference and speech-first screen priority at matched quality, privacy and bitrate caps
+R03.L3	Design · Go media router	tracks/R03.md	Copy-per-receiver versus immutable payload sharing with individual headers. Hold pacing constant before changing schedulers
+R05.L3	Design · Recovery and congestion	tracks/R05.md	Sweep cache duration and request coalescing during random loss, burst loss and a group key change
+R08.L3	Design · Room state and operations	tracks/R08.md	Restart the API, stall storage, duplicate a command and disconnect during speaker promotion in a controlled lab
+R06.L3	Design · Scale and geography	tracks/R06.md	One server versus a regional relay under 10%, 50% and 90% remote viewers. Include a partition
+R07.L3	Design · Broadcast and recording	tracks/R07.md	Compare direct WebRTC and a produced CDN audience. Separate remuxing, transcoding and compositing
+R01.L4	Evaluate · Browser and transport	tracks/R01.md	First audio, first readable frame, CPU and working features by exact browser build
+R02.L4	Evaluate · Membership and encryption	tracks/R02.md	Two revocation times, missed keyframes, key handling and RFC test-vector outcomes
+R09.L4	Evaluate · Access and content protection	tracks/R09.md	Unauthorized grants, cutoff time, false attribution, legitimate lockouts, retention and privacy impact
+R04.L4	Evaluate · Classroom quality	tracks/R04.md	OCR with blinded checks, speech gaps, visible update delay, camera smoothness, client CPU and cost
+R03.L4	Evaluate · Go media router	tracks/R03.md	CPU-seconds per student-minute, allocations, peak memory, stale sends and p99 queue age under one slow receiver
+R05.L4	Evaluate · Recovery and congestion	tracks/R05.md	Bytes spent on late repairs, audible gaps, time to readable code and recovery across a bandwidth step
+R08.L4	Evaluate · Room state and operations	tracks/R08.md	Duplicate state, lost events, recovery time, tail latency, cleanup and integration steps
+R06.L4	Evaluate · Scale and geography	tracks/R06.md	Cross-region traffic, total cost, extra delay, stalled routes and recovery under failover
+R07.L4	Evaluate · Broadcast and recording	tracks/R07.md	End-to-end cost, delay, stalls, audio overlap on promotion, storage, A/V drift and recovery
+R01.L5	Decide · Browser and transport	tracks/R01.md	A supported-client matrix with explicit refusal behavior for missing private-mode features
+R02.L5	Decide · Membership and encryption	tracks/R02.md	A stated trust boundary, remaining impersonation risks and review requirements before any production E2EE claim
+R09.L5	Decide · Access and content protection	tracks/R09.md	A user-facing protection statement with residual copying risk, explicit limits and review triggers
+R04.L5	Decide · Classroom quality	tracks/R04.md	The simplest allocator that meets the student outcome. Reject savings caused by stale code
+R03.L5	Decide · Go media router	tracks/R03.md	A concurrency and ownership model with safe shutdown and an explicit memory limit
+R05.L5	Decide · Recovery and congestion	tracks/R05.md	A bounded recovery policy with conditions for giving up on an expired repair
+R08.L5	Decide · Room state and operations	tracks/R08.md	Boundary between the Go package, service and Softiq. Include rollout and rollback behavior
+R06.L5	Decide · Scale and geography	tracks/R06.md	A capacity envelope and a trigger for adding relays, including the case for staying on one node
+R07.L5	Decide · Broadcast and recording	tracks/R07.md	An explicit produced-event profile with recorder permissions, cost crossover and no private fallback
+X01	A secure join under load	SYNTHESIS.md	Combine R01, R02, R03, R05 and R09. Trace a burst of joins and one removal through the same encrypted room. Confirm the first readable frame, key-change safety and room rights together.
+X02	An affordable, usable lesson	SYNTHESIS.md	Combine R03, R04, R05, R06 and R08. Recompute fixture C with all dependencies and a failed reconnect. Reject a cheaper result that loses usable minutes.
+X03	A safe broadcast handoff	SYNTHESIS.md	Combine R01, R02, R06, R07, R08 and R09. Resolve recording rights, consent, provider failure, stage delay and an unsupported device. No silent downgrade.
+S01	Final synthesis and go/no-go	SYNTHESIS.md	Join all nine L5 conclusions and X01–X03. Write the final research report using the report template. Record a scoped build, reuse or defer decision with a validation backlog.

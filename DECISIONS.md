@@ -1,0 +1,23 @@
+# Decision history
+
+## D001 · Scope · 15 December 2026
+
+The goal is a reusable open-source Go communications project. Softiq is a later integration target. Research comes first. Each research area follows a five-level pyramid. No framework, cryptographic implementation or production launch has been selected.
+
+## D002 · Working assumptions · 15 December 2026
+
+Use the original plan’s nine tracks. Start with the 50-student editing class from [F01](notes/F01.md). The 15% cost hypothesis and numerical quality thresholds are provisional. Change them openly before evaluation if calibration requires it. The proposed process is one step per session by default. Revisit if dependencies block parallel investigation.
+
+## D003 · Project name · 15 December 2026
+
+The maintainer chose **Gophair**. Use `gophair` for the repository and proposed Go package. Keep the original two-tone wordmark and Pip the gopher. The [identity guide](BRAND.md) includes the artwork credit. This naming decision leaves F02 as the next research step.
+
+## D004 · Private join evidence · 15 December 2026
+
+Proposed research rule from [F02](notes/F02.md). Track admission, secure transport, group key installation, authenticated media and speech output separately. A single connected event is simpler to collect but can precede usable speech. RFC 9605 §4.4.4 permits a frame to arrive without a usable key, and WebRTC playout counters can include synthesized samples.
+
+For R01, R02, R08, R09 and X01, correlate the same device and session across those observations without logging secrets. This adds client instrumentation and privacy costs. Keep configurations that expose frame keys to the application server separate in X02. Revisit the observations if a controlled output check shows a simpler reliable proxy. No cryptographic stack selected.
+
+## Adding a decision
+
+Give each entry an ID, date, scope, status, linked note, alternatives, evidence, rationale, tradeoff, impact on other tracks and condition to revisit. Attribute user decisions separately from proposals. If replaced, keep the old entry and add the successor’s ID.

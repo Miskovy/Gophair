@@ -1,0 +1,13 @@
+# Gophair · Cross-track findings
+
+The table is a list of unresolved questions. Update a row with links to actual notes as soon as a dependency becomes clear. For each L5 decision, add a short result, a confidence statement and the conditions that would reverse it.
+
+| Review | Tracks | Conflict to resolve | Joint acceptance evidence |
+| --- | --- | --- | --- |
+| X01 | R01, R02, R03, R05, R09 | [F02](notes/F02.md) separates admission, transport, key availability and playout. An early screen refresh may be unusable. A removed device must remain excluded. | Use R08’s admission record to verify the device bound to the group credential. Trace key changes, first authenticated audio, speech output, [first readable line](references/EXAMPLE.md), sender bytes and speech gaps through join and removal. |
+| X02 | R03, R04, R05, R06, R08 | A router can look cheaper by sending less useful video or shifting CPU to the instructor. [F02](notes/F02.md) also identifies a key distribution mismatch. | Count clients, relays, failed joins and recovery per usable hour. Check who can derive frame keys in each configuration. Report server-held key cases separately from strict private results. |
+| X03 | R01, R02, R06, R07, R08, R09 | A recording worker or stage transition may change who can see content. | Explicit policy, opt-in flow, handoff timeline, failure behavior and a list of plaintext recipients. |
+
+## S01 · Final review
+
+Use [the report template](templates/REPORT.md). Every main recommendation needs at least one traceable note. Include deferrals and contradictions. A design that wins in isolation must survive the joint review or be revised. Prioritize the stated privacy boundary and usable quality over a local performance improvement.
