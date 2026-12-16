@@ -8,6 +8,10 @@ The table is a list of unresolved questions. Update a row with links to actual n
 | X02 | R03, R04, R05, R06, R08 | A router can look cheaper by sending less useful video or shifting CPU to the instructor. [F02](notes/F02.md) also identifies a key distribution mismatch. | Count clients, relays, failed joins and recovery per usable hour. Check who can derive frame keys in each configuration. Report server-held key cases separately from strict private results. |
 | X03 | R01, R02, R06, R07, R08, R09 | A recording worker or stage transition may change who can see content. | Explicit policy, opt-in flow, handoff timeline, failure behavior and a list of plaintext recipients. |
 
+### Shared evidence for the joint reviews
+
+Apply [D013](MEASUREMENT.md) across the existing reviews. X01 separates setup, key transitions, independent decode and readable output. X02 includes steady delivery, recovery, misses, client costs and tails by matched feature pair. X03 checks authorized production overhead and declared recipients. Keep standard, strict private and production contracts distinct. None may lose WebRTC transport protection. Carry the 250 ms and 5 ms questions as untested aspirations into S01, with feature evidence for developer documentation.
+
 ### F03 · Reconnect and removal
 
 - **X01.** [F03](notes/F03.md) adds three observations to the [F02](notes/F02.md) join trace. Correlate the R08 permission decision, last router confirmation and last safe sender transition. Check the excluded device against fresh encrypted frames independently of delivery. A pause request or an epoch number alone leaves safety unresolved. [D005](DECISIONS.md) is proposed and untested.
@@ -29,8 +33,14 @@ The maintainer accepted F01–F05 after [F05](notes/F05.md) passed independent r
 ### R01.L1 · Private screen delivery
 
 - **X01.** [R01.L1](notes/R01.L1.md) separates browser consent, publication and subscription rights, two protected hops, member keys and a usable decoder reference. A new viewer can authenticate a frame yet lack a prior picture. Correlate the sender switch, first independently decodable picture for the selected encoding and first correct visible line. Preserve exclusion through repairs and queued traffic. R02 and R09 still need to verify the device and sender binding.
-- **X02.** [D011](DECISIONS.md) proposes checking both revision and critical characters in the final synthetic viewport under the accepted F04 clocks. A legible edit can coexist with an exposed first frame. Report protection separately. Record the codec and selected network path during the edit on each hop, since both can change. R04 and R05 should distinguish lost edits from incomplete observations and account for refresh bytes, speech disruption and observer load. The effect of a fresh picture after a key change remains unknown.
+- **X02.** The maintainer accepted R01.L1 and [D011 under D012](DECISIONS.md), subject to validation. Check both revision and critical characters in the final synthetic viewport under the accepted F04 clocks. A legible edit can coexist with an exposed first frame. Report protection separately. Record the codec and selected network path during the edit on each hop, since both can change. R04 and R05 should distinguish lost edits from incomplete observations and account for refresh bytes, speech disruption and observer load. The effect of a fresh picture after a key change remains unknown.
 - **Reference scope.** [D010](DECISIONS.md) registers go2rtc for [browser playback](tracks/R01.md), [router behavior](tracks/R03.md), [repair and queues](tracks/R05.md) and [protocol adaptation](tracks/R07.md). Only the pinned browser selection example was examined here. No comparison candidate or privacy boundary changed.
+
+### R02.L1 · Membership and encryption
+
+- **X01.** [R02.L1](notes/R02.L1.md) and proposed [D014](DECISIONS.md) separate the accepted roster, endpoint key installation and actual publisher switch. Joiners need a current decodable picture. Exclusion requires verified safe transitions or enforceable stops at all potential publishers, even if routes already stopped. R08 and R09 must bind device evidence to the right admission. Preserve F04’s six measures through conflicts and distinguish timely recovery from safe exclusion.
+- **X02.** Separate per-association, per-packet, per-protected-unit and per-change work. Report client and server burden and the last required transition. The proposed p95 of paired edit-delay increments is open for calibration. A standard meeting can only be a diagnostic for the E2EE difference. A missing eligible output cannot disappear from the score.
+- **X03.** Keep profile and recipients explicit through admission, replacement and playback. A missing private capability requires a clear refusal or suspension. A production processor with content keys creates a different trust boundary. Membership alone cannot establish instructor authorship against an insider or prevent copying.
 
 ## S01 · Final review
 

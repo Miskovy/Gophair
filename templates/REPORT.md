@@ -6,5 +6,6 @@
 4. **Combined results.** Resolve X01 through X03. Explain each case where a subsystem winner would worsen the complete product.
 5. **Architecture.** Draw ownership, media flow, trust boundaries and failure behavior. Define the proposed Go API boundary and client responsibilities.
 6. **Economics.** Compare matched configurations. Report usable student-hours, join success, bandwidth, compute, client costs and sensitivity to prices.
+   Include the [shared latency and feature results](../MEASUREMENT.md) by profile, tail uncertainty, missed outputs, recovery and the evidence for each future developer documentation entry.
 7. **Risk and readiness.** Separate reviewed protections, unverified hypotheses, deferred work and residual risks. Include a clear release boundary for Softiq.
 8. **Next investment.** Give the smallest falsifiable prototype, its exit criteria, test budget and rollback path. Link every consequential conclusion to evidence in the project.

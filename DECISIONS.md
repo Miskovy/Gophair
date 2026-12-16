@@ -54,11 +54,27 @@ The maintainer supplied [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc/tree/
 
 ## D011 · Evidence of a displayed edit · 15 December 2026
 
-Proposed for review in [R01.L1](notes/R01.L1.md), extending D004 and applying [F04](notes/F04.md) to screen output. Correlate a unique synthetic revision and its exact critical text at source and in the student’s composed viewport. Time first readable content separately from later edits. Bound sampling and clock uncertainty. Preserve an observed miss through replacement and distinguish it from missing evidence.
+Accepted subject to validation under D012. Originally proposed in [R01.L1](notes/R01.L1.md), extending D004 and applying [F04](notes/F04.md) to screen output. Correlate a unique synthetic revision and its exact critical text at source and in the student’s composed viewport. Time first readable content separately from later edits. Bound sampling and clock uncertainty. Preserve an observed miss through replacement and distinguish it from missing evidence.
 
 Packet, decoder and compositor events may be cheaper to collect. Their relative cost is unmeasured. [RFC 9605 §6.2](https://datatracker.ietf.org/doc/html/rfc9605#section-6.2) explains how decryption can succeed while decoding fails. Even successful decoding cannot certify final scale or the visible symbol. For X01 and X02, R01, R04 and R05 should account for observer cost and validate coverage and reading accuracy. Revisit if a simpler proxy matches independent output checks or the observer changes playback, misses content or requires unsafe collection. No capture of real lessons or threshold change authorized.
 
-Clarified 16 December 2026. F04 already defines the original join, source edit and moderator request clocks. D011 proposes how to recognize the visible edit. Privacy requires separate evidence starting at the first protected publication.
+Clarified 16 December 2026. F04 already defines the original join, source edit and moderator request clocks. D011 defines how to recognize the visible edit. Privacy requires separate evidence starting at the first protected publication.
+
+## D012 · R01.L1 accepted · 16 December 2026
+
+The maintainer reported that [R01.L1](notes/R01.L1.md) passed independent review and accepted D011 as the research method. Keep the independent output check because a decoded frame can still display the wrong symbol. Validate surface coverage, timing error, observer overhead and reading accuracy by script against blinded human judgments before relying on it. Protect diagnostics and verify first-frame privacy separately. Reopen the affected observation if coverage or scoring fails. Browser support and feasibility remain unverified.
+
+## D013 · Shared latency and feature requirements · 16 December 2026
+
+The maintainer requires [latency budgets and feature comparisons](MEASUREMENT.md) across applicable tracks and joint reviews. A single end-to-end average can conceal setup, a missed reference or work shifted to a client. Separate six timelines, report meaningful tails and failures, compare controlled feature pairs and carry costs and limits into developer documentation. More instrumentation and matched runs add cost. Check observer effects and keep unresolved estimates visible.
+
+Investigate standard meetings, strict private classrooms and authorized production as separate candidate contracts. Keep WebRTC transport protection mandatory everywhere. A different trust boundary disqualifies an equivalent comparison. Private sessions retain mandatory frame protection and cannot downgrade. The 250 ms and 5 ms questions are exploratory. Keep F04’s existing thresholds provisional pending independent calibration. Revisit definitions if the timing precision, matching or threat model fails. No queue change, product choice, experiment or spending approved.
+
+## D014 · Evidence of the media key transition · 16 December 2026
+
+Proposed for review in [R02.L1](notes/R02.L1.md), refining D005 and F04. Link the device admission, accepted roster change, local key derivation, actual safe switch or verified stop at each potential publisher, and independent receiver evidence. Keep first independent decode and D011 visible output as separate recovery milestones. A Commit receipt, local exporter success or incremented epoch is easier to observe. [RFC 9420 §14](https://www.rfc-editor.org/rfc/rfc9420.html#section-14) describes conflicting changes and [RFC 9605 §6.2](https://www.rfc-editor.org/rfc/rfc9605.html#section-6.2) explains the resulting need to check media timing separately.
+
+For X01 and X02, disclose unverified publishers, pending exposure, telemetry costs and lost eligible output. Never log secrets. A partition can leave completion unbounded. Revisit if a simpler signal establishes equivalent evidence through crashes and isolation, or the assumed endpoint trust fails. No key management protocol, timeout or budget has been selected.
 
 ## Adding a decision
 

@@ -18,6 +18,8 @@ Five shared foundation steps precede nine pyramids. We complete one level across
 
 Follow the [working agreement](AGENTS.md) and [level definitions](README.md). The numbered research tracks match section 15 of the study. G0–G5 in section 16 describe product milestones. The steps here subdivide the research and validation work. Closing a research note never grants production readiness.
 
+Apply [latency budgets, feature overhead and security profiles](MEASUREMENT.md) across all nine tracks. Carry measured costs, benefits, limitations and failure behavior into future developer documentation. The queue order stands.
+
 ## Where the pyramids meet
 
 [SYNTHESIS.md](SYNTHESIS.md) holds the live conflicts. X01 tests encrypted joins, X02 tests quality against total cost and X03 tests the broadcast trust transition. S01 combines those reviews and all nine recommendations. Reopen earlier notes if an integration invalidates a local winner.
