@@ -10,7 +10,7 @@ The table is a list of unresolved questions. Update a row with links to actual n
 
 ### Shared evidence for the joint reviews
 
-Apply [D013](MEASUREMENT.md) across the existing reviews. X01 separates setup, key transitions, independent decode and readable output. X02 includes steady delivery, recovery, misses, client costs and tails by matched feature pair. X03 checks authorized production overhead and declared recipients. Keep standard, strict private and production contracts distinct. None may lose WebRTC transport protection. Carry the 250 ms and 5 ms questions as untested aspirations into S01, with feature evidence for developer documentation.
+Apply [D013](MEASUREMENT.md) across the existing reviews. X01 separates setup, key transitions, independent decode and readable output. X02 includes steady delivery, recovery, misses, client costs and tails by matched feature pair. X03 checks authorized production overhead and declared recipients. Keep standard, strict private and production contracts distinct. None may lose WebRTC transport protection. Carry the original and extended [D016 p95 questions](MEASUREMENT.md#extended-p95-feasibility-questions) as untested aspirations into S01. Preserve the distinction between ordinary screen video, synchronized state and combined operation. Require same-event network attribution, separate regional conditions, equivalent tuned competitors and evidence for developer documentation.
 
 ### F03 · Reconnect and removal
 
@@ -38,9 +38,15 @@ The maintainer accepted F01–F05 after [F05](notes/F05.md) passed independent r
 
 ### R02.L1 · Membership and encryption
 
-- **X01.** [R02.L1](notes/R02.L1.md) and proposed [D014](DECISIONS.md) separate the accepted roster, endpoint key installation and actual publisher switch. Joiners need a current decodable picture. Exclusion requires verified safe transitions or enforceable stops at all potential publishers, even if routes already stopped. R08 and R09 must bind device evidence to the right admission. Preserve F04’s six measures through conflicts and distinguish timely recovery from safe exclusion.
+- **X01.** [R02.L1](notes/R02.L1.md) and [D014](DECISIONS.md), accepted as methodology under D015, separate the accepted roster, endpoint key installation and actual publisher switch. Joiners need a current decodable picture. Exclusion requires verified safe transitions or enforceable stops at all potential publishers, even if routes already stopped. R08 and R09 must bind device evidence to the right admission. Preserve F04’s six measures through conflicts and distinguish timely recovery from safe exclusion.
 - **X02.** Separate per-association, per-packet, per-protected-unit and per-change work. Report client and server burden and the last required transition. The proposed p95 of paired edit-delay increments is open for calibration. A standard meeting can only be a diagnostic for the E2EE difference. A missing eligible output cannot disappear from the score.
 - **X03.** Keep profile and recipients explicit through admission, replacement and playback. A missing private capability requires a clear refusal or suspension. A production processor with content keys creates a different trust boundary. Membership alone cannot establish instructor authorship against an insider or prevent copying.
+
+### R09.L1 · Access and content protection
+
+- **X01.** [R09.L1](notes/R09.L1.md) traces a video-only replacement device and a stale source subscriber. Under proposed [D017](DECISIONS.md), bind each authorized object and action to its permitted devices and current generation. For a full removal verify permission, delivery and key exclusion for all affected scopes, including queued deltas, snapshot fetches and isolated writers. A correct refusal and a failed eligible return can coexist.
+- **X02.** Keep ordinary video independently usable and observable under D011. A local editor render cannot rescue a missed video edit. Report synchronized state and combined results separately, including recovery bytes, device cost, critical characters and speech-to-edit skew. An edit sent before the instructor display needs a causal input or commit timestamp for network attribution. Compare like-for-like trust and disclosure only.
+- **X03.** Recheck explicit opt-in for any production recipient. Archive playback, slide assets, source files and live viewing can have different audiences. Withdrawal can limit future access. It cannot recall prior plaintext. A session mark is fallible evidence with its own readability and privacy costs.
 
 ## S01 · Final review
 

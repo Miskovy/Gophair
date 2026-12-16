@@ -8,7 +8,7 @@ Write the one question in words an instructor or developer would recognize. Say 
 
 Summarize the result in plain language. Define new terms and give a worked example. Include a diagram for flows or trust boundaries.
 
-Apply the [shared requirements](../MEASUREMENT.md) at this level. Identify the session profile, affected timelines, overlapping work, feature controls, client costs and open evidence. Keep security differences visible.
+Apply the [shared requirements](../MEASUREMENT.md) at this level. Identify the session profile, affected timelines, overlapping work, feature controls, client costs and open evidence. Keep security differences visible. For each optimization identify the strongest tuned baseline, when a simpler option wins, expected material benefit, costs and rejection criterion. Define event boundaries, network attribution and missing evidence. Require parity in security and classroom quality.
 
 ## Evidence
 

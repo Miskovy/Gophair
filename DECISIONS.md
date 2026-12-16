@@ -72,9 +72,25 @@ Investigate standard meetings, strict private classrooms and authorized producti
 
 ## D014 · Evidence of the media key transition · 16 December 2026
 
-Proposed for review in [R02.L1](notes/R02.L1.md), refining D005 and F04. Link the device admission, accepted roster change, local key derivation, actual safe switch or verified stop at each potential publisher, and independent receiver evidence. Keep first independent decode and D011 visible output as separate recovery milestones. A Commit receipt, local exporter success or incremented epoch is easier to observe. [RFC 9420 §14](https://www.rfc-editor.org/rfc/rfc9420.html#section-14) describes conflicting changes and [RFC 9605 §6.2](https://www.rfc-editor.org/rfc/rfc9605.html#section-6.2) explains the resulting need to check media timing separately.
+Accepted as research methodology under D015. Originally proposed in [R02.L1](notes/R02.L1.md), refining D005 and F04. Link the device admission, accepted roster change, local key derivation, actual safe switch or verified stop at each potential publisher, and independent receiver evidence. Keep first independent decode and D011 visible output as separate recovery milestones. A Commit receipt, local exporter success or incremented epoch is easier to observe. [RFC 9420 §14](https://www.rfc-editor.org/rfc/rfc9420.html#section-14) describes conflicting changes and [RFC 9605 §6.2](https://www.rfc-editor.org/rfc/rfc9605.html#section-6.2) explains the resulting need to check media timing separately.
 
 For X01 and X02, disclose unverified publishers, pending exposure, telemetry costs and lost eligible output. Never log secrets. A partition can leave completion unbounded. Revisit if a simpler signal establishes equivalent evidence through crashes and isolation, or the assumed endpoint trust fails. No key management protocol, timeout or budget has been selected.
+
+## D015 · R02.L1 and D014 accepted · 16 December 2026
+
+The maintainer reported that [R02.L1](notes/R02.L1.md) passed independent review and accepted D014 as methodology. A local key export alone cannot establish what a remote publisher used. Preserve the separate observations and the original F04 clocks. Verify credential binding, endpoint integrity, view agreement, insider attribution, isolation, replay, erasure, restart safety and sender evidence before relying on the design. Trust, browser support, cost and implementation remain open. Reopen the earliest failed assumption if the evidence contradicts exclusion.
+
+## D016 · Performance and comparison scope · 16 December 2026
+
+The maintainer extended D013 with [precise latency definitions, exploratory p95 questions and candidate comparisons](MEASUREMENT.md). Require directional observations and matched events. Keep favorable regional paths distinct from the F04 matrix. Preserve the original thresholds, calibration requirements and full classroom score. A separate encrypted editor, board or slide representation may trade local rendering speed for greater disclosure and state management. Evaluate it separately from arbitrary video and keep arbitrary screen sharing available.
+
+Require the strongest defensible tuned competitor and a simpler control under equivalent guarantees, material benefit, failure criteria and complete operating costs. Revisit a comparison if a stronger baseline, different trust boundary or unresolved measurement error would change the conclusion. No new stage, queue change, performance promise, implementation or expenditure.
+
+## D017 · Separate rights for synchronized content · 16 December 2026
+
+Proposed for review in [R09.L1](notes/R09.L1.md). Scope consent, device authorization, key eligibility, delivery and withdrawal to each approved representation. Keeping only ordinary encrypted video is the simpler alternative when source authorization or benefits are uncertain. Pinned CodeMirror source shows that a serialized update can include inserted text. A classroom-wide secret with a public purpose label cannot restrict decryption to a subset who all share that secret.
+
+Apply D014 evidence per affected scope. A whole-admission completion claim must cover every required route, object and publisher. Report media results separately, preserve F04 clocks and treat prior copies as a residual risk. Separate audiences add key distribution, storage, client work, failure handling and renewal cost. X01 must check device replacement and stale readers, X02 must score representations separately and X03 must verify every new recipient. Revisit if consent cannot follow the object, safe withdrawal cannot be established or the benefit is immaterial against a simpler matched alternative. No editor protocol, watermark or access product selected.
 
 ## Adding a decision
 

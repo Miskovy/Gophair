@@ -18,7 +18,7 @@ Five shared foundation steps precede nine pyramids. We complete one level across
 
 Follow the [working agreement](AGENTS.md) and [level definitions](README.md). The numbered research tracks match section 15 of the study. G0–G5 in section 16 describe product milestones. The steps here subdivide the research and validation work. Closing a research note never grants production readiness.
 
-Apply [latency budgets, feature overhead and security profiles](MEASUREMENT.md) across all nine tracks. Carry measured costs, benefits, limitations and failure behavior into future developer documentation. The queue order stands.
+Apply [latency budgets, feature overhead and security profiles](MEASUREMENT.md) across all nine tracks. Carry measured costs, benefits, limitations and failure behavior into future developer documentation. Use the [candidate comparisons](MEASUREMENT.md#candidate-mechanisms-and-initial-challenges) within these tracks. Separate conventional video from synchronized application state. The queue order stands.
 
 ## Where the pyramids meet
 
