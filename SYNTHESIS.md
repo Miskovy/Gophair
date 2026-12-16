@@ -20,11 +20,17 @@ The table is a list of unresolved questions. Update a row with links to actual n
 
 ### F05 · Foundation review
 
-[F05](notes/F05.md) recommends Level 1 research only, pending independent review. The maintainer accepted the [F04 method](notes/F04.md), recorded in [D007](DECISIONS.md). Numerical limits and the proposed race timings have different roles.
+The maintainer accepted F01–F05 after [F05](notes/F05.md) passed independent review. [D007–D009](DECISIONS.md) carry the [F04 method](notes/F04.md) into Level 1. Replay timings are proposed inputs. Numerical limits still require independent calibration. All nine open questions in F05 remain research tasks.
 
 - **X01 and X02 · Safe exclusion versus uninterrupted speech.** Keep access cutoff (P and D) distinct from K. A pause request cannot prove a sender stopped. Include all six measurements and charge lost eligible time. Record the ordering actually observed. A delayed acceptance rejected after reconnect cannot by itself prove expiry enforcement.
 - **X02 · Comparable protection versus cost savings.** Retain 500 scheduled student-minutes for normal, eligible reconnect and unauthorized removal scenarios. Only the authorized minute-six removal has 495. A cheaper stack with weaker admission enforcement or shifted client work cannot win on that basis. Preserve X02’s no-loss check alongside the provisional margin until calibration and explicit resolution.
 - **X03 · Scope.** A separate produced event needs explicit opt-in and a list of plaintext recipients. No classroom result authorizes or predicts that transition.
+
+### R01.L1 · Private screen delivery
+
+- **X01.** [R01.L1](notes/R01.L1.md) separates browser consent, publication and subscription rights, two protected hops, member keys and a usable decoder reference. A new viewer can authenticate a frame yet lack a prior picture. Correlate the sender switch, first independently decodable picture for the selected encoding and first correct visible line. Preserve exclusion through repairs and queued traffic. R02 and R09 still need to verify the device and sender binding.
+- **X02.** [D011](DECISIONS.md) proposes checking both revision and critical characters in the final synthetic viewport under the accepted F04 clocks. A legible edit can coexist with an exposed first frame. Report protection separately. Record the codec and selected network path during the edit on each hop, since both can change. R04 and R05 should distinguish lost edits from incomplete observations and account for refresh bytes, speech disruption and observer load. The effect of a fresh picture after a key change remains unknown.
+- **Reference scope.** [D010](DECISIONS.md) registers go2rtc for [browser playback](tracks/R01.md), [router behavior](tracks/R03.md), [repair and queues](tracks/R05.md) and [protocol adaptation](tracks/R07.md). Only the pinned browser selection example was examined here. No comparison candidate or privacy boundary changed.
 
 ## S01 · Final review
 

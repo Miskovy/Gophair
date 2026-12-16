@@ -1,19 +1,19 @@
 # Gophair · Research checkpoint
 
-Current = R01.L1
+Current = R02.L1
 
 ## Last completed
 
-The maintainer accepted [F04](notes/F04.md) after independent review. Its clarified schedule fixes 500 eligible student-minutes for normal, eligible reconnect and unauthorized removal scenarios, and 495 for authorized removal at second 300. Noor’s proposed extra invitation tests a delayed acceptance. The other two speaking turns remain. Replay offsets are independent of calibrated performance limits.
+The maintainer accepted F01–F05 after independent review. Keep [F05’s open questions and reopening criteria](notes/F05.md), [F04’s comparison rules](notes/F04.md) and [D007–D009](DECISIONS.md). Numerical limits, calibration, equivalent enforcement, costs and X02’s quality margin remain open. D010 registers go2rtc as supplementary for R01, R03, R05 and R07. Primary comparisons stand.
 
-[F05](notes/F05.md) is complete and awaits independent review. The foundations support beginning Level 1 research. No earlier note required reopening. See [D007–D008](DECISIONS.md) and [synthesis](SYNTHESIS.md). Safety can require interrupting a lesson. Matching device-specific enforcement and client costs can change an economic comparison. Shared credentials, isolated publishers, equivalent reference behavior, the X02 quality margin and calibration remain unresolved. No experiment ran or stack was selected.
+[R01.L1](notes/R01.L1.md) is complete and awaits independent review. Stop here until reviewed. The trace follows keyframe E41 and dependent edit E42. RFC 9605 §6.2 explains how a newcomer can decrypt E42 yet lack E41. The pinned go2rtc source illustrates playback selection. D011 proposes checking the visible synthetic revision and critical text under F04’s accepted clocks, with clock and sampling uncertainty. Verify protection from the first frame separately. See [X01 and X02](SYNTHESIS.md).
 
-## One question for the next session
+Exact browser support, protected packet formats, first-frame protection, credential binding and reliable display observation remain unverified. No experiments, spending, performance claims, implementation or architecture selection.
 
-After F05 review, what must a browser do for a student to receive a privately shared screen with the instructor’s consent and see the correct edit?
+## Next action after review
 
-Read [R01.L1](tracks/R01.md#r01l1), [F02](notes/F02.md), the [F05 review](notes/F05.md) and relevant [study](references/Gophair_Research_Plan.md) sections 3, 6, 9 and 13. Use primary standards and the [note template](templates/NOTE.md) to trace one success and one failure.
+Trace how an admitted device gains access to private media and how a removed device can lose access to future frames. Read [R02.L1](tracks/R02.md#r02l1), [F02](notes/F02.md), [F03](notes/F03.md), [R01.L1](notes/R01.L1.md) and [study](references/Gophair_Research_Plan.md) sections 4–6 and 18.
 
 ## Exit condition
 
-Define the browser and transport terms. Diagram screen consent, codecs, encoded transforms, packetization, ICE and optional TURN through verified output. Separate documented behavior from actual browser support. Stop after R01.L1. Remain in research mode.
+Explain DTLS-SRTP, SFrame, MLS, device identity, epoch transitions and visible metadata through one success and one failure. Separate standard guarantees from proposed trust assumptions. Stop after R02.L1. No Level 2 work.

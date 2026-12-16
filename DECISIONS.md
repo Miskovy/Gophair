@@ -42,7 +42,23 @@ For X01 and X02 the independent script fixes scheduled student-minutes at 500 fo
 
 [F05](notes/F05.md) recommends beginning Level 1 across all nine tracks after independent review. Waiting for calibrated prices and a selected implementation would delay the work needed to identify comparable systems. The counterexamples and source checks support defining research questions now. They cannot establish feasibility, a cost advantage or product readiness.
 
-X01 must preserve verified exclusion even if safe suspension interrupts the lesson. X02 must charge that interruption and the cost of equivalent enforcement. Keep the no-loss check visible until an explicit quality margin is settled. X03 requires a distinct consented production boundary. Reopen the earliest affected note on contradictory evidence as described in F05. This recommendation remains pending review.
+X01 must preserve verified exclusion even if safe suspension interrupts the lesson. X02 must charge that interruption and the cost of equivalent enforcement. Keep the no-loss check visible until an explicit quality margin is settled. X03 requires a distinct consented production boundary. Reopen the earliest affected note on contradictory evidence as described in F05. See D009 for the review outcome.
+
+## D009 · Foundation accepted · 15 December 2026
+
+The maintainer reported that [F05](notes/F05.md) passed independent review and accepted F01–F05. Proceed one item at a time through Level 1 across the nine tracks. D008’s conditions stand. Acceptance covers the research method. Feasibility, device and publisher verification, reference parity, calibration, prices, client budgets and X02’s possible quality margin remain open. Keep the [F04](notes/F04.md) limits provisional and the F05 reopening criteria in force. No architecture, experiment, spending or production milestone is approved.
+
+## D010 · Supplementary reference · 15 December 2026
+
+The maintainer supplied [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc/tree/415368ebebe2bb82d56df48c41433ed128abfb3e) at commit `415368ebebe2bb82d56df48c41433ed128abfb3e`. Use the scoped questions in [R01](tracks/R01.md), [R03](tracks/R03.md), [R05](tracks/R05.md) and [R07](tracks/R07.md). A streaming bridge offers useful comparisons at individual boundaries. Keep all primary candidates and the queue intact. Differences in source media, encryption, fan-out and client work can limit transfer. Require matched evidence before adopting a mechanism or claiming an advantage.
+
+## D011 · Evidence of a displayed edit · 15 December 2026
+
+Proposed for review in [R01.L1](notes/R01.L1.md), extending D004 and applying [F04](notes/F04.md) to screen output. Correlate a unique synthetic revision and its exact critical text at source and in the student’s composed viewport. Time first readable content separately from later edits. Bound sampling and clock uncertainty. Preserve an observed miss through replacement and distinguish it from missing evidence.
+
+Packet, decoder and compositor events may be cheaper to collect. Their relative cost is unmeasured. [RFC 9605 §6.2](https://datatracker.ietf.org/doc/html/rfc9605#section-6.2) explains how decryption can succeed while decoding fails. Even successful decoding cannot certify final scale or the visible symbol. For X01 and X02, R01, R04 and R05 should account for observer cost and validate coverage and reading accuracy. Revisit if a simpler proxy matches independent output checks or the observer changes playback, misses content or requires unsafe collection. No capture of real lessons or threshold change authorized.
+
+Clarified 16 December 2026. F04 already defines the original join, source edit and moderator request clocks. D011 proposes how to recognize the visible edit. Privacy requires separate evidence starting at the first protected publication.
 
 ## Adding a decision
 
