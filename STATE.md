@@ -1,19 +1,19 @@
 # Gophair · Research checkpoint
 
-Current = R04.L1
+Current = R03.L1
 
 ## Last completed
 
-The maintainer accepted F01–F05, [R01.L1](notes/R01.L1.md) with D011 subject to validation, and [R02.L1](notes/R02.L1.md) with D014 as methodology under [D015](DECISIONS.md). Device binding, client trust, insider attribution, safe restart, isolated publishers and actual exclusion remain unverified. Preserve [F05’s reopening rules](notes/F05.md), [F04’s comparison rules](notes/F04.md), all six removal measures and provisional limits.
+The maintainer accepted F01–F05, R01.L1 with D011 subject to validation, R02.L1 with D014 and [R09.L1](notes/R09.L1.md) with D017. [D018](DECISIONS.md) distinguishes continuing readers, verified final-reader suspension and fresh restart. Silence cannot prove exclusion. Preserve both [editor clocks](MEASUREMENT.md#two-required-editor-clocks), independent calibration and the instructor responsiveness guard. Enforcement and timing evidence remain open.
 
-[D013 and D016](MEASUREMENT.md) require directional, event-level timing and comparisons with tuned alternatives. Separate favorable regional paths, ordinary screen video, synchronized state and combined results. All p95 figures are research questions. Mandatory WebRTC protection and strict classroom application E2EE stand.
+[R04.L1](notes/R04.L1.md) is complete and awaits independent review. Stop here until reviewed. Noor’s bandwidth step is separate from the primary and stress conditions. A lower target can help only if available, protected and decodable. A missed edit stays missed after recovery. Pinned encoder source illustrates a possible pre-network drop. Proposed D019 requires verified classroom outcomes against tuned and simpler controls. No priority policy has won.
 
-[R09.L1](notes/R09.L1.md) is complete and awaits independent review. Stop here until reviewed. Pinned CodeMirror source shows that updates can contain inserted text. Proposed D017 separates rights and cutoff evidence for pixels, source and other approved objects. Prior copies remain possible. Source consent, device handoff, role-specific key distribution, playback enforcement and safe revocation across stores and writers require validation. See [X01–X03](SYNTHESIS.md). No measurements, implementation, spending or architecture selection.
+Keep [F04](notes/F04.md), F05’s reopening rules, six removal measures, [shared comparisons](MEASUREMENT.md) and [joint reviews](SYNTHESIS.md). Score ordinary video, synchronized state and combined use separately. Browser support, protected layers, camera floors, client costs, tail evidence and calibration remain unresolved. Mandatory transport protection and strict private E2EE stand. No architecture choice, experiments, spending or implementation.
 
 ## One next action after review
 
-How can students hear the explanation and read the correct edit when capacity falls? Read [R04.L1](tracks/R04.md#r04l1), [F01](notes/F01.md), F04, R01.L1, R09.L1, [shared requirements](MEASUREMENT.md) and [study](references/Gophair_Research_Plan.md) sections 9 and 13–14.
+How can a Go router forward a protected packet to 50 students without a stalled receiver blocking others or retaining obsolete data? Read [R03.L1](tracks/R03.md#r03l1), F03, R01.L1, R04.L1 and [study](references/Gophair_Research_Plan.md) sections 2–3 and 8.
 
 ## Exit condition
 
-Explain simulcast, scalable coding, content hints, viewport and student-minute scoring with one success and one failure. Relate speech timing to visible edits while keeping conventional video independently scored. Stop after R04.L1. No Level 2 work.
+Explain RTP, RTCP, packet ownership, independent outgoing state and backpressure through one success and one failure. Separate processing, scheduling, queueing and intentional pacing. Stop after R03.L1. No Level 2 work.

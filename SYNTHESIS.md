@@ -44,9 +44,15 @@ The maintainer accepted F01–F05 after [F05](notes/F05.md) passed independent r
 
 ### R09.L1 · Access and content protection
 
-- **X01.** [R09.L1](notes/R09.L1.md) traces a video-only replacement device and a stale source subscriber. Under proposed [D017](DECISIONS.md), bind each authorized object and action to its permitted devices and current generation. For a full removal verify permission, delivery and key exclusion for all affected scopes, including queued deltas, snapshot fetches and isolated writers. A correct refusal and a failed eligible return can coexist.
-- **X02.** Keep ordinary video independently usable and observable under D011. A local editor render cannot rescue a missed video edit. Report synchronized state and combined results separately, including recovery bytes, device cost, critical characters and speech-to-edit skew. An edit sent before the instructor display needs a causal input or commit timestamp for network attribution. Compare like-for-like trust and disclosure only.
+- **X01.** [R09.L1](notes/R09.L1.md) traces a video-only replacement device and a stale source subscriber. Under [D017 accepted with D018](DECISIONS.md), bind each authorized object and action to its permitted devices and current generation. For a full removal verify permission, delivery and key exclusion for all affected scopes, including queued deltas, snapshot fetches and isolated writers. Distinguish positive controls with remaining readers from verified final-reader suspension and fresh restart. Silence cannot prove exclusion. A correct refusal and a failed eligible return can coexist.
+- **X02.** Keep ordinary video independently usable and observable under D011. A local editor render cannot rescue a missed video edit. Report synchronized state and combined results separately, including recovery bytes, device cost, critical characters and speech-to-edit skew. For every synchronized edit score signed presentation offset and causal delay independently, with an instructor responsiveness guard. Compare like-for-like trust and disclosure only.
 - **X03.** Recheck explicit opt-in for any production recipient. Archive playback, slide assets, source files and live viewing can have different audiences. Withdrawal can limit future access. It cannot recall prior plaintext. A session mark is fallible evidence with its own readability and privacy costs.
+
+### R04.L1 · Classroom quality under pressure
+
+- **X01.** [R04.L1](notes/R04.L1.md) requires the chosen encrypted target to have complete protection units, accessible dependencies and a safe switch. Record whether a lost edit originated before encoding, in delivery, at a key transition or after decoding. Preserve uncertainty if the origin cannot be established. A refresh must preserve exclusion.
+- **X02.** [Proposed D019](DECISIONS.md) follows Noor through 3 Mbps → 600 kbps → 3 Mbps separately from F04’s primary and stress conditions. Distinguish path congestion, publisher contention, receiver overload and SFU backlog. Pair speech and visual events. Count the required camera and effects on other students. Recovery cannot undo a missed edit. Compare equivalent tuned controls before crediting optional lesson intent.
+- **X02 and X03.** Keep independent video, synchronized state and combined scores, the two D018 editor clocks and instructor guard. A better offset bought by delaying the instructor has no causal benefit. A lesson label, camera requirement or asset right cannot be assumed to transfer to another teaching situation or produced event.
 
 ## S01 · Final review
 

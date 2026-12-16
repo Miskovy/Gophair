@@ -88,9 +88,21 @@ Require the strongest defensible tuned competitor and a simpler control under eq
 
 ## D017 · Separate rights for synchronized content · 16 December 2026
 
-Proposed for review in [R09.L1](notes/R09.L1.md). Scope consent, device authorization, key eligibility, delivery and withdrawal to each approved representation. Keeping only ordinary encrypted video is the simpler alternative when source authorization or benefits are uncertain. Pinned CodeMirror source shows that a serialized update can include inserted text. A classroom-wide secret with a public purpose label cannot restrict decryption to a subset who all share that secret.
+Accepted under D018 as research methodology following [R09.L1](notes/R09.L1.md). Scope consent, device authorization, key eligibility, delivery and withdrawal to each approved representation. Keeping only ordinary encrypted video is the simpler alternative when source authorization or benefits are uncertain. Pinned CodeMirror source shows that a serialized update can include inserted text. A classroom-wide secret with a public purpose label cannot restrict decryption to a subset who all share that secret.
 
 Apply D014 evidence per affected scope. A whole-admission completion claim must cover every required route, object and publisher. Report media results separately, preserve F04 clocks and treat prior copies as a residual risk. Separate audiences add key distribution, storage, client work, failure handling and renewal cost. X01 must check device replacement and stale readers, X02 must score representations separately and X03 must verify every new recipient. Revisit if consent cannot follow the object, safe withdrawal cannot be established or the benefit is immaterial against a simpler matched alternative. No editor protocol, watermark or access product selected.
+
+## D018 · R09.L1 and D017 accepted with refinements · 16 December 2026
+
+The maintainer reported that [R09.L1](notes/R09.L1.md) passed independent review and accepted D017 as methodology. Keep D014 evidence per scope. Distinguish continuing readers, the final reader and fresh restart. A quiet channel can reflect loss or idleness. Require affirmative authority, enforcement and writer evidence. Record verified suspension separately from tested decryption outcomes. Recheck after isolation and restart. How to enforce this on actual devices remains open.
+
+For synchronized editors retain both [signed presentation offset and independent causal delay](MEASUREMENT.md#two-required-editor-clocks). Delaying the instructor display can improve the offset without helping the student. Calibrate independent criteria for both and guard instructor responsiveness. The additional observations impose clock and instrumentation costs. Revisit if either observation or the authorized audience cannot be established. X01–X03 retain the existing privacy, quality, comparison and no-downgrade rules. No new numerical gate or architecture was adopted.
+
+## D019 · Classroom allocation evidence · 16 December 2026
+
+Proposed for review in [R04.L1](notes/R04.L1.md). Compare task-aware allocation against tuned ordinary adaptation and a simple fixed priority or pinned-view policy. Follow an eligible student from the capacity change through sustained correct recovery. Record the actual protected targets, offered load, dependency and switching events, queue age, sender and receiver pressure, intelligible words, critical edits, required camera output and signed speech-to-edit timing. Verify the other students too. A rate estimate or decoded frame alone cannot establish a usable minute.
+
+[RFC 9605 §6.1](https://www.rfc-editor.org/rfc/rfc9605.html#section-6.1) constrains selective encrypted forwarding. A refresh can restore decoding while adding load. Extra encodings, intent signals and observation can consume client resources or expose metadata. For X01 and X02 preserve F04, D011, D013, D014 and D016–D018, separate representation scores and both editor clocks. Reject added complexity if simpler controls match outcomes or the gain depends on weaker privacy, missed service or shifted costs. No intent classifier, priority order, codec or threshold selected.
 
 ## Adding a decision
 
