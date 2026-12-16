@@ -51,8 +51,22 @@ The maintainer accepted F01–F05 after [F05](notes/F05.md) passed independent r
 ### R04.L1 · Classroom quality under pressure
 
 - **X01.** [R04.L1](notes/R04.L1.md) requires the chosen encrypted target to have complete protection units, accessible dependencies and a safe switch. Record whether a lost edit originated before encoding, in delivery, at a key transition or after decoding. Preserve uncertainty if the origin cannot be established. A refresh must preserve exclusion.
-- **X02.** [Proposed D019](DECISIONS.md) follows Noor through 3 Mbps → 600 kbps → 3 Mbps separately from F04’s primary and stress conditions. Distinguish path congestion, publisher contention, receiver overload and SFU backlog. Pair speech and visual events. Count the required camera and effects on other students. Recovery cannot undo a missed edit. Compare equivalent tuned controls before crediting optional lesson intent.
+- **X02.** [D019, accepted under D020](DECISIONS.md) follows Noor through 3 Mbps → 600 kbps → 3 Mbps separately from F04’s primary and stress conditions. Distinguish path congestion, publisher contention, receiver overload and SFU backlog. Pair speech and visual events. Count the required camera and effects on other students. Recovery cannot undo a missed edit. Compare equivalent tuned controls before crediting optional lesson intent.
 - **X02 and X03.** Keep independent video, synchronized state and combined scores, the two D018 editor clocks and instructor guard. A better offset bought by delaying the instructor has no causal benefit. A lesson label, camera requirement or asset right cannot be assumed to transfer to another teaching situation or produced event.
+
+### Application policies and engine guarantees
+
+Under [D020–D023](DECISIONS.md) apply the [configuration record](POLICY.md) within every track. Keep the fixed Softiq workload while testing reusable mechanisms. Distinguish an application’s requested plan, the authorized resolved version, installed routes and observed output. Measure validation, propagation, overlapping versions and extension costs. Reject any policy path that bypasses session guarantees.
+
+- **X01.** Verify grants across view changes, reconnection, stale revisions, old repairs and object withdrawal. A selected view cannot grant access. Maintain strict E2EE and require evidence of authorized current output.
+- **X02.** Softiq’s instructor selects mandatory content. Pins affect permitted optional content only. For programming, reduce optional camera quality then suspend only affected delivery if necessary. Restore safely. Report degradation separately and retain F04’s required camera. Pair aggregate results with [individual and subgroup harm](MEASUREMENT.md#individual-harm-and-competitive-claims). Pursue no-loss superiority. A cost tradeoff requires accepted calibrated tolerances and floors. The one-point case remains provisional. Reject unacceptable regressions and withhold claims when evidence is incomplete.
+- **X03.** A preset or custom route cannot admit a new plaintext recipient. Keep explicit enrollment, separate authorization and consent for production. No implicit migration from private service.
+
+### R03.L1 · Independent forwarding
+
+- **X01.** [R03.L1](notes/R03.L1.md#removal-and-shutdown) and [proposed D024](DECISIONS.md) distinguish cancelling a queue, the last possible local submission, subsequent wire departure and cryptographic exclusion. Verify every affected transport, generation and repair path before confirming D. An unobserved downstream queue leaves enforcement open.
+- **X02.** One immutable fragment may reduce queued copies while private outgoing protection, descriptors and repair mappings still scale with destinations. Bound work and retained bytes across rooms. Check shared socket waits, scheduler delay, pacing, queue age, missing output and the other 49 receivers alongside Noor. Arithmetic is illustrative. Compare with fresh copies before crediting complexity.
+- **X03.** Check lifetime and fresh authority separately for any added output. A compatible payload creates no right to reuse a subscription or deliver prior history. The [pinned go2rtc example](notes/R03.L1.md#9-a-supplementary-source-example) illustrates buffered delivery only. No primary comparisons or privacy requirements changed.
 
 ## S01 · Final review
 

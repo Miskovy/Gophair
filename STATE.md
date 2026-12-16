@@ -1,19 +1,19 @@
 # Gophair · Research checkpoint
 
-Current = R03.L1
+Current = R05.L1
 
 ## Last completed
 
-The maintainer accepted F01–F05, R01.L1 with D011 subject to validation, R02.L1 with D014 and [R09.L1](notes/R09.L1.md) with D017. [D018](DECISIONS.md) distinguishes continuing readers, verified final-reader suspension and fresh restart. Silence cannot prove exclusion. Preserve both [editor clocks](MEASUREMENT.md#two-required-editor-clocks), independent calibration and the instructor responsiveness guard. Enforcement and timing evidence remain open.
+The maintainer accepted F01–F05, R01.L1 with D011 subject to validation, R02.L1 with D014, R09.L1 with D017–D018 refinements and [R04.L1](notes/R04.L1.md) with D019 as methodology. [D020–D023](DECISIONS.md) distinguish a general-purpose Go-native engine from Softiq’s reference workload. Apply [policy research](POLICY.md) in all nine tracks. Instructor-selected views and optional camera degradation are application choices. Preserve F04’s required camera. Report individual harm. No numerical loss tolerance is approved.
 
-[R04.L1](notes/R04.L1.md) is complete and awaits independent review. Stop here until reviewed. Noor’s bandwidth step is separate from the primary and stress conditions. A lower target can help only if available, protected and decodable. A missed edit stays missed after recovery. Pinned encoder source illustrates a possible pre-network drop. Proposed D019 requires verified classroom outcomes against tuned and simpler controls. No priority policy has won.
+[R03.L1](notes/R03.L1.md) is complete and awaits independent review with proposed D024. Stop here until reviewed. A shared fragment can outlive its route. A closed channel can yield buffered packets. A Go Unix write may wait under a shared socket lock. Track last use, final authorized submission and verified output independently. Library lifetimes, safe limits, contention, protected layer support and comparative costs remain open. No architecture, API, measurement or implementation selected.
 
-Keep [F04](notes/F04.md), F05’s reopening rules, six removal measures, [shared comparisons](MEASUREMENT.md) and [joint reviews](SYNTHESIS.md). Score ordinary video, synchronized state and combined use separately. Browser support, protected layers, camera floors, client costs, tail evidence and calibration remain unresolved. Mandatory transport protection and strict private E2EE stand. No architecture choice, experiments, spending or implementation.
+Keep [F04](notes/F04.md), F05 reopening rules, [measurement requirements](MEASUREMENT.md) and [joint reviews](SYNTHESIS.md). Preserve mandatory transport protection, strict private E2EE, six removal measures, per-object withdrawal, final-reader safeguards, both editor clocks and instructor guard. Score ordinary video, synchronized state and combined use separately. Timings and thresholds remain provisional. No experiments or spending.
 
 ## One next action after review
 
-How can a Go router forward a protected packet to 50 students without a stalled receiver blocking others or retaining obsolete data? Read [R03.L1](tracks/R03.md#r03l1), F03, R01.L1, R04.L1 and [study](references/Gophair_Research_Plan.md) sections 2–3 and 8.
+When does repairing old video hurt fresh speech? Read [R05.L1](tracks/R05.md#r05l1), R01.L1, R03.L1, R04.L1 and [study](references/Gophair_Research_Plan.md) sections 8–9, 13 and 18.
 
 ## Exit condition
 
-Explain RTP, RTCP, packet ownership, independent outgoing state and backpressure through one success and one failure. Separate processing, scheduling, queueing and intentional pacing. Stop after R03.L1. No Level 2 work.
+Trace one success and one failure covering feedback, keyframe requests, retransmission, loss bursts and decoding deadlines. Stop after R05.L1 for independent review. No Level 2 work.

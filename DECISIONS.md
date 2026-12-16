@@ -100,9 +100,37 @@ For synchronized editors retain both [signed presentation offset and independent
 
 ## D019 · Classroom allocation evidence · 16 December 2026
 
-Proposed for review in [R04.L1](notes/R04.L1.md). Compare task-aware allocation against tuned ordinary adaptation and a simple fixed priority or pinned-view policy. Follow an eligible student from the capacity change through sustained correct recovery. Record the actual protected targets, offered load, dependency and switching events, queue age, sender and receiver pressure, intelligible words, critical edits, required camera output and signed speech-to-edit timing. Verify the other students too. A rate estimate or decoded frame alone cannot establish a usable minute.
+Originally proposed for review in [R04.L1](notes/R04.L1.md). Accepted as methodology under D020. Compare task-aware allocation against tuned ordinary adaptation and a simple fixed priority or pinned-view policy. Follow an eligible student from the capacity change through sustained correct recovery. Record the actual protected targets, offered load, dependency and switching events, queue age, sender and receiver pressure, intelligible words, critical edits, required camera output and signed speech-to-edit timing. Verify the other students too. A rate estimate or decoded frame alone cannot establish a usable minute.
 
 [RFC 9605 §6.1](https://www.rfc-editor.org/rfc/rfc9605.html#section-6.1) constrains selective encrypted forwarding. A refresh can restore decoding while adding load. Extra encodings, intent signals and observation can consume client resources or expose metadata. For X01 and X02 preserve F04, D011, D013, D014 and D016–D018, separate representation scores and both editor clocks. Reject added complexity if simpler controls match outcomes or the gain depends on weaker privacy, missed service or shifted costs. No intent classifier, priority order, codec or threshold selected.
+
+## D020 · R04.L1 review and the boundary of the engine · 16 December 2026
+
+The maintainer accepted [R04.L1](notes/R04.L1.md) and D019 as research methodology following independent review. The allocations remain hypotheses. Clarifying D001 and the [study §§2–3](references/Gophair_Research_Plan.md), Gophair is a general-purpose, open-source, Go-native real-time communication and broadcasting engine under investigation. Softiq supplies the primary reference application and workload. Keep its vocabulary, entities and business rules outside the core. D021–D022 and teaching priorities throughout earlier notes apply to that application only.
+
+Investigate reusable mechanisms with validated initialization defaults, room creation policies and safe, bounded changes where justified. Keep transport security, cryptographic correctness, authorization, memory safety and established session guarantees invariant. [Policy research](POLICY.md) applies across all nine tracks. Compare fixed behavior with presets and specialized strategies. Extra configuration must justify validation, update, memory and support costs. Revisit any proposed option that cannot preserve those guarantees or lacks a distinct use case. No public API or runtime model selected.
+
+## D021 · Softiq programming lessons under congestion · 16 December 2026
+
+Maintainer reference policy for [R04.L1](notes/R04.L1.md). When all three streams cannot fit, preserve intelligible speech and readable teaching content wherever possible. Reduce optional instructor camera quality first, then temporarily suspend that delivery only for affected receivers if necessary. Keep other receivers independent. Restore when sustainable capacity and a safe switch permit. Count suspension as degraded service. A required camera view is governed by D022.
+
+Compare with retaining the camera and reducing another track. Missing facial cues and recovery bursts may hurt learning. Reassess the policy with per-student evidence, especially where the camera conveys the task. R03–R05 must report graceful degradation separately. The original [F04](notes/F04.md) camera obligation and X02 denominator stand.
+
+## D022 · Softiq required view · 16 December 2026
+
+Maintainer reference policy. The instructor selects the required screen, camera, whiteboard, presentation or other supported surface. Distinguish required, secondary and optional output. Local pins and subscription preferences may influence permitted optional content only. This preserves a common task at the cost of some local choice. Authorization, privacy, accessibility, device and capacity limits still apply. Report unavailable required output as degraded or failed. Never infer a grant from selection.
+
+R01, R03–R05, R08 and R09 must investigate [live changes](POLICY.md#changing-a-required-view) against a simpler fixed view. Revisit the transition method on stale delivery, disclosure, inaccessible content or avoidable interruption. Keep X01 and X03 audience checks. This decision does not change the fixed F04 schedule.
+
+## D023 · Project-wide competitive claims · 16 December 2026
+
+Maintainer decision following [R04.L1](notes/R04.L1.md). Pursue quality-preserving superiority first. The acceptable loss remains undecided. One percentage point is a sensitivity case only. Aggregate usable minutes can hide repeated harm to one receiver. Require the [individual evidence and three outcomes](MEASUREMENT.md#individual-harm-and-competitive-claims) in every applicable comparison. More granular evidence costs instrumentation and independent runs. An explicitly labeled cost tradeoff requires separately calibrated and accepted tolerances and individual floors with equivalent security. Reject unacceptable regressions and withhold claims on insufficient evidence. Preserve F04 and X01–X03 until an independently calibrated successor is accepted.
+
+## D024 · Evidence for independent forwarding · 16 December 2026
+
+Proposed for independent review in [R03.L1](notes/R03.L1.md). Trace a protected fragment and all owners through fan-out, discard, repair, withdrawal and last release. Require separate evidence of final authorized handoff, retained storage and useful output for the constrained receiver and healthy peers. A channel can still yield buffered work after close. A [Go Unix send path](https://github.com/golang/go/blob/go1.24.0/src/internal/poll/fd_unix.go#L444-L468) can wait under a shared descriptor lock. Queue separation alone cannot certify isolation.
+
+Compare independent copies and simple bounded execution with sharing and alternative scheduling under equivalent protection and pacing. Include update, retention, contention, observation and client costs. For X01 withhold cutoff if stale work can still submit. For X02 require individual outcomes and full-service evidence under D023. For X03 recheck each new destination’s authority. Revisit on different ownership or completion contracts, unsafe reuse, missed deadlines, cross-receiver harm or no material benefit. No concurrency or buffer design selected.
 
 ## Adding a decision
 

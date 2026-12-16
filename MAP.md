@@ -20,6 +20,8 @@ Follow the [working agreement](AGENTS.md) and [level definitions](README.md). Th
 
 Apply [latency budgets, feature overhead and security profiles](MEASUREMENT.md) across all nine tracks. Carry measured costs, benefits, limitations and failure behavior into future developer documentation. Use the [candidate comparisons](MEASUREMENT.md#candidate-mechanisms-and-initial-challenges) within these tracks. Separate conventional video from synchronized application state. The queue order stands.
 
+Apply [mechanism and policy research](POLICY.md) within each existing level. Distinguish engine invariants, application choices and the fixed Softiq comparison. Report [individual harm and the scope of competitive claims](MEASUREMENT.md#individual-harm-and-competitive-claims).
+
 ## Where the pyramids meet
 
 [SYNTHESIS.md](SYNTHESIS.md) holds the live conflicts. X01 tests encrypted joins, X02 tests quality against total cost and X03 tests the broadcast trust transition. S01 combines those reviews and all nine recommendations. Reopen earlier notes if an integration invalidates a local winner.

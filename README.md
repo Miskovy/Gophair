@@ -18,6 +18,8 @@
 
 Gophair is a research project exploring how Go applications could host WebRTC meetings, screen sharing and live broadcasts. The goal is an open-source engine developers can embed in an application or run as a separate service.
 
+Gophair is intended as a general-purpose, Go-native communications and broadcasting engine. Softiq is the primary reference application. Its classroom rules illustrate how an application could use [configurable mechanisms](POLICY.md).
+
 **Status · Research phase.** This repository contains the architecture study, research notes and a progress checker. There is no installable media engine yet.
 
 ## The first test

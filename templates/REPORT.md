@@ -1,5 +1,7 @@
 # Gophair final research report
 
+Separate reusable mechanisms from reference policies. Include the [configuration records](../POLICY.md), measured extension costs and gaps, and [claim classifications](../MEASUREMENT.md#individual-harm-and-competitive-claims) with the worst receiver outcomes. Keep degraded and full service distinct.
+
 1. **Decision.** Which capabilities justify an independent engine? Which should be reused, deferred or contributed upstream? State the intended workload.
 2. **Method.** Record versions, comparison controls, privacy assumptions, quality targets, uncertainty and missing evidence.
 3. **Nine conclusions.** Include R01 through R09 with one evidence link, strongest alternative, limitation and decision per track.
