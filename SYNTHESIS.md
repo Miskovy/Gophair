@@ -64,9 +64,15 @@ Under [D020–D023](DECISIONS.md) apply the [configuration record](POLICY.md) wi
 
 ### R03.L1 · Independent forwarding
 
-- **X01.** [R03.L1](notes/R03.L1.md#removal-and-shutdown) and [proposed D024](DECISIONS.md) distinguish cancelling a queue, the last possible local submission, subsequent wire departure and cryptographic exclusion. Verify every affected transport, generation and repair path before confirming D. An unobserved downstream queue leaves enforcement open.
+- **X01.** [R03.L1](notes/R03.L1.md#removal-and-shutdown) and [D024 accepted under D025](DECISIONS.md) distinguish cancelling a queue, the last possible local submission, subsequent wire departure and cryptographic exclusion. Verify every affected transport, generation and repair path before confirming D. An unobserved downstream queue leaves enforcement open.
 - **X02.** One immutable fragment may reduce queued copies while private outgoing protection, descriptors and repair mappings still scale with destinations. Bound work and retained bytes across rooms. Check shared socket waits, scheduler delay, pacing, queue age, missing output and the other 49 receivers alongside Noor. Arithmetic is illustrative. Compare with fresh copies before crediting complexity.
 - **X03.** Check lifetime and fresh authority separately for any added output. A compatible payload creates no right to reuse a subscription or deliver prior history. The [pinned go2rtc example](notes/R03.L1.md#9-a-supplementary-source-example) illustrates buffered delivery only. No primary comparisons or privacy requirements changed.
+
+### R05.L1 · What a repair can still save
+
+- **X01.** Under [D025 and proposed D026](DECISIONS.md), match protected feedback to the original output across rollover, delayed reports, switches, generation changes and key transitions. An evicted old packet can share a number with a new one. Require unambiguous authority and identity for media, repairs and parity through final submission. Verify a usable current refresh after key change. Never postpone withdrawal for batching.
+- **X02.** [R05.L1](notes/R05.L1.md) separates original presentation, remaining reference usefulness, authorization cutoff and maximum retention. The 655.36-second cycle at 100 packets/s can occur within warm-up plus scoring. That is arithmetic only. Preserve any missed E42 even if a late repair restores E43. Attribute later benefit only with decoder and output evidence. Include duplicate work, queue age, fresh speech, individual harm, all 49 peers and restoration from 600 kbps. Keep camera degradation separate from full service.
+- **X03.** Additional paths, retained parity and refreshes need their own audience checks and costs. Neither a request nor a production role implies access to historical private media. [Policy choices](POLICY.md) remain distinct from engine invariants, Softiq priorities and project evidence rules.
 
 ## S01 · Final review
 

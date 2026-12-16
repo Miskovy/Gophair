@@ -73,6 +73,10 @@ Record ingress wire time, application receive, queue entry, policy release time,
 
 Report active packet service on the dependent path, time runnable but unscheduled, lock or backlog waits, intentional pacing, socket/kernel delays and total residence. Raw queue residence is enqueue to dequeue and may contain several of those intervals. Partition overlapping waits once for elapsed accounting and retain raw spans for diagnosis. Report shared ingress CPU once per input and incremental work per copy, plus aggregate CPU per delivered student-minute. Never divide a slow subscriber’s elapsed wait by fan-out. If only application boundaries are observable, label the narrower result. Timing overhead and timestamp precision must be small enough to distinguish the claim.
 
+### Recovery attribution
+
+Use [D025 and the R05.L1 analysis](notes/R05.L1.md) for delayed work. Keep the original presentation clock, the remaining ability to restore a dependency, authorization cutoff and maximum safe retention separate. Trace extended packet identity across rollover, source and generation changes, first send, feedback, expiry, actual decoder acceptance and subsequent correct output. A NACK, cache hit or successful send alone cannot establish benefit. Preserve late and missed outputs, ambiguity, correct denials, repair bytes, competing speech and recovery costs. The proposed D026 attribution method still needs independent review.
+
 ## Compare each optional feature enabled and disabled
 
 1. Specify the benefit, user-visible failure it addresses, eligible profiles, preconditions and simplest baseline. Predeclare paired runs with randomized order, equivalent state reset and identical device/build, workload, source edits, codecs, quality rules, network traces, concurrency, faults, observer and run duration. Toggle one capability. Record actual changes in behavior, including output quality and interactions with other features. Predeclare additional combinations if interactions matter.

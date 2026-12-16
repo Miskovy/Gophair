@@ -28,6 +28,8 @@ Each row describes candidate values to investigate and a recommended starting de
 | Repair history bounds retention | Off or bounded by age, bytes and items. Start off for minimal retention where allowed. | Per stream and destination mappings within aggregate budgets | Cache memory and repair bytes versus loss recovery. Old packets can cross grants. | Require negotiated feedback and useful deadlines. Decline stale repairs. Match F04 repair options in both arms. | Expire safely. Renegotiate when needed. Extend through validated retention classes. |
 | Optional integrations add specialized functions | None by default to minimize dependencies. Separately authorized state sync, event processing or archive. | Operator installs, room opts in, device and object grants restrict each recipient | Client work, storage, bandwidth, source disclosure and operational dependencies | Require compatible peers and explicit consent. Refuse unsupported required functions. No private plaintext worker. | Only within existing trust and verified transitions. Add separately reviewed adapters or isolated workers. |
 
+For recovery, apply the [candidate records](notes/R05.L1.md#recovery-candidates-under-challenge) and [D025 timing and identity constraints](notes/R05.L1.md#four-limits-on-recovery). A longer opportunity to repair decoder state cannot extend authorization or retention. No recovery strategy may change the benchmark clock.
+
 ## Resolve once, enforce continuously
 
 A candidate resolution process follows. A fixed policy with a small table is the control.

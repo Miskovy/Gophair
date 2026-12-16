@@ -1,19 +1,19 @@
 # Gophair · Research checkpoint
 
-Current = R05.L1
+Current = R08.L1
 
 ## Last completed
 
-The maintainer accepted F01–F05, R01.L1 with D011 subject to validation, R02.L1 with D014, R09.L1 with D017–D018 refinements and [R04.L1](notes/R04.L1.md) with D019 as methodology. [D020–D023](DECISIONS.md) distinguish a general-purpose Go-native engine from Softiq’s reference workload. Apply [policy research](POLICY.md) in all nine tracks. Instructor-selected views and optional camera degradation are application choices. Preserve F04’s required camera. Report individual harm. No numerical loss tolerance is approved.
+The maintainer accepted F01–F05 and R01.L1, R02.L1, R09.L1, R04.L1 and R03.L1 with their methodology and validation limits. [D025](DECISIONS.md) records acceptance of D024, verification of [POLICY.md](POLICY.md) and D020–D023, and checked R03 arithmetic only. Keep engine invariants, supported developer choices, Softiq reference policies and project-wide evidence rules separate.
 
-[R03.L1](notes/R03.L1.md) is complete and awaits independent review with proposed D024. Stop here until reviewed. A shared fragment can outlive its route. A closed channel can yield buffered packets. A Go Unix write may wait under a shared socket lock. Track last use, final authorized submission and verified output independently. Library lifetimes, safe limits, contention, protected layer support and comparative costs remain open. No architecture, API, measurement or implementation selected.
+[R05.L1](notes/R05.L1.md) is complete and awaits independent review with proposed D026. Stop here until reviewed. At an illustrative 100 packets/s a sequence value repeats after 655.36 seconds. A delayed NACK can alias another packet even after eviction. Trace source and output histories, rollover, switches and receiver generations. Separate original presentation, remaining decoder usefulness, authorization and retention. A late reference may help future pictures or be skipped. Neither erases a missed edit. Browser support, actual decoder evidence, safe feedback bounds, costs and recovery policies remain open.
 
-Keep [F04](notes/F04.md), F05 reopening rules, [measurement requirements](MEASUREMENT.md) and [joint reviews](SYNTHESIS.md). Preserve mandatory transport protection, strict private E2EE, six removal measures, per-object withdrawal, final-reader safeguards, both editor clocks and instructor guard. Score ordinary video, synchronized state and combined use separately. Timings and thresholds remain provisional. No experiments or spending.
+Preserve [F04](notes/F04.md), F05 reopening rules, [measurement requirements](MEASUREMENT.md), [joint reviews](SYNTHESIS.md), strict private E2EE, transport security and all six removal observations. Keep individual safeguards, required-camera scoring, separate degradation and representation outcomes, both editor clocks and the instructor guard. No accepted loss margin, algorithm, benchmark or capacity claim. No implementation, experiments, spending or Level 2 work.
 
 ## One next action after review
 
-When does repairing old video hurt fresh speech? Read [R05.L1](tracks/R05.md#r05l1), R01.L1, R03.L1, R04.L1 and [study](references/Gophair_Research_Plan.md) sections 8–9, 13 and 18.
+How do ordered room commands keep permissions correct through reconnects and shutdown while earlier work is pending? Read [R08.L1](tracks/R08.md#r08l1), F03, R02.L1, R03.L1, R05.L1 and [study](references/Gophair_Research_Plan.md) sections 2–3, 7 and 17.
 
 ## Exit condition
 
-Trace one success and one failure covering feedback, keyframe requests, retransmission, loss bursts and decoding deadlines. Stop after R05.L1 for independent review. No Level 2 work.
+Trace one success and one failure covering command ordering, permissions, reconnect generations, replay, attendance, overload and shutdown. Stop after R08.L1 for independent review.

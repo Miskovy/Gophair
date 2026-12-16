@@ -128,9 +128,21 @@ Maintainer decision following [R04.L1](notes/R04.L1.md). Pursue quality-preservi
 
 ## D024 · Evidence for independent forwarding · 16 December 2026
 
-Proposed for independent review in [R03.L1](notes/R03.L1.md). Trace a protected fragment and all owners through fan-out, discard, repair, withdrawal and last release. Require separate evidence of final authorized handoff, retained storage and useful output for the constrained receiver and healthy peers. A channel can still yield buffered work after close. A [Go Unix send path](https://github.com/golang/go/blob/go1.24.0/src/internal/poll/fd_unix.go#L444-L468) can wait under a shared descriptor lock. Queue separation alone cannot certify isolation.
+Originally proposed in [R03.L1](notes/R03.L1.md) and accepted as methodology under D025. Trace a protected fragment and all owners through fan-out, discard, repair, withdrawal and last release. Require separate evidence of final authorized handoff, retained storage and useful output for the constrained receiver and healthy peers. A channel can still yield buffered work after close. A [Go Unix send path](https://github.com/golang/go/blob/go1.24.0/src/internal/poll/fd_unix.go#L444-L468) can wait under a shared descriptor lock. Queue separation alone cannot certify isolation.
 
 Compare independent copies and simple bounded execution with sharing and alternative scheduling under equivalent protection and pacing. Include update, retention, contention, observation and client costs. For X01 withhold cutoff if stale work can still submit. For X02 require individual outcomes and full-service evidence under D023. For X03 recheck each new destination’s authority. Revisit on different ownership or completion contracts, unsafe reuse, missed deadlines, cross-receiver harm or no material benefit. No concurrency or buffer design selected.
+
+## D025 · Forwarding review and repair refinements · 16 December 2026
+
+The maintainer accepted [R03.L1](notes/R03.L1.md) and D024 as research methodology after independent review. The review verified [POLICY.md](POLICY.md) and D020–D023. Preserve four distinct scopes. Engine invariants constrain all configurations. Developers choose supported policies within them. Softiq supplies business decisions and the primary workload. Project-wide comparison and claim rules govern the evidence. All four arithmetic rows were independently checked under their assumptions. None establishes measured performance or supported capacity.
+
+Carry two refinements into R03, R05, X01 and X02. Verify missing-packet identity across rollover, reordering, delayed feedback, source switches and receiver replacement. A matching 16-bit number alone is insufficient. Distinguish original presentation, future decoder usefulness, authorization cutoff and maximum safe retention. [RFC 8834 §6.1](https://www.rfc-editor.org/rfc/rfc8834.html#section-6.1) supports considering decoder state. Reject ambiguous delivery and preserve all original clocks. Additional mapping and reference tracking cost memory and may disclose metadata. Reassess if a simpler bounded approach gives equivalent verified outcomes. No algorithm selected.
+
+## D026 · Evidence of useful recovery · 16 December 2026
+
+Proposed for independent review in [R05.L1](notes/R05.L1.md). Follow a verified original gap through extended output identity, repair or refusal, decoder action and useful presentation. Report on-time completion, late display and benefit to future references separately. Preserve misses and the original clocks. [RFC 8834 §6.1](https://www.rfc-editor.org/rfc/rfc8834.html#section-6.1) recognizes decoder repair value. A [pinned receive path](https://github.com/webrtc-mirror/webrtc/blob/3710345e71ad3a7c1f4ed4efef152fd4fc24869a/video/frame_decode_timing.cc#L32-L62) can also skip late work. Feedback alone cannot establish either outcome.
+
+Compare with ordinary bounded repair, omission where permitted and current refresh. Include feedback, discarded work, privacy, receiver observation cost, fresh speech and harm to other destinations. X01 must reject ambiguous or unauthorized recovery through the last send. X02 must show actual useful output under D023. X03 keeps production recipients separate. Revisit if instrumentation changes timing materially, decoder evidence is inaccessible, or simpler controls match the gain. No algorithm, threshold or browser support claim.
 
 ## Adding a decision
 
