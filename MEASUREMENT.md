@@ -75,7 +75,26 @@ Report active packet service on the dependent path, time runnable but unschedule
 
 ### Recovery attribution
 
-Use [D025 and the R05.L1 analysis](notes/R05.L1.md) for delayed work. Keep the original presentation clock, the remaining ability to restore a dependency, authorization cutoff and maximum safe retention separate. Trace extended packet identity across rollover, source and generation changes, first send, feedback, expiry, actual decoder acceptance and subsequent correct output. A NACK, cache hit or successful send alone cannot establish benefit. Preserve late and missed outputs, ambiguity, correct denials, repair bytes, competing speech and recovery costs. The proposed D026 attribution method still needs independent review.
+Use [D025 and the R05.L1 analysis](notes/R05.L1.md) for delayed work. Keep the original presentation clock, the remaining ability to restore a dependency, authorization cutoff and maximum safe retention separate. Trace extended packet identity across rollover, source and generation changes, first send, feedback, expiry, actual decoder acceptance and subsequent correct output. A NACK, cache hit or successful send alone cannot establish benefit. Preserve late and missed outputs, ambiguity, correct denials, repair bytes, competing speech and recovery costs. D026 is accepted with [D027’s pinned evidence refinement](notes/R05.L1.md#what-frame-history-can-establish).
+
+For each relevant original and dependent unit preserve these eight observations separately. They describe evidence boundaries. Record actual ordering, repeated scheduling, cancellation, overlapping work and clock uncertainty.
+
+| Observation | What to verify |
+| --- | --- |
+| Packet arrival | Direction, generation, source and extended identity, original or repair, arrival and authentication outcome |
+| Frame assembly | Which fragments formed the complete unit, assembly time and separate protection checks |
+| Dependency eligibility | Target and references considered available by the buffer, including assumptions behind that decision |
+| Frame extraction and scheduling | Record each extraction, schedule, queue release, skip and cancellation separately. Internal history may advance here. |
+| Decoder submission | Actual invocation, identity and return status. Posting work can precede a stop. |
+| Successful decoded output | Correlated output callback or equivalent verified decoder evidence. Resolve delayed errors, reorder, concealment and reference use. A successful submission alone is insufficient. |
+| Actual presentation | Evidence at the intended visible surface with timing bounds. Renderer handoff alone leaves presentation open. |
+| Correct useful application output | D011 current revision, readable critical characters, intended viewport and task timing, including the related speech where applicable |
+
+Correlate synthetic IDs, track, generation, timestamps and dependencies across stages. Distinguish unobserved, failed, skipped and intentionally undisplayed reference frames. Preserve a directly verified visible result even if internal attribution remains unknown. Never reconstruct decoder success from history or infer which repair helped from aggregate counters. Charge instrumentation costs. Preserve original missed outputs and validate observation precision independently.
+
+### Room operation evidence
+
+For [R08.L1](notes/R08.L1.md) and dependent work, retain the first submission time, logical identity, attempts, committed outcome, enforcement proofs, consumer reconciliation and cleanup as distinct observations. Include late responses, unknown outcomes, event gaps and shutdown deadlines. Separate caller wait from ongoing work. Compare equal durability, recovery and security promises across deployment modes. Track control queue age and memory, delayed media, hidden host or storage costs and lost eligible time. Preserve F04’s fixed replay and all six removal measures separately from additional faults. D028 remains proposed.
 
 ## Compare each optional feature enabled and disabled
 

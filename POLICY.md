@@ -50,6 +50,10 @@ Distinguish requested, committed, installed and actually visible versions. Prepa
 
 Measure from the original change request through conflicts to each receiver’s correct new output. Report stale presentations, interruption, duplicate work and any disclosure. Compare with a fixed view and simple stop-then-start where applicable. Keep this variant outside the fixed F04 run.
 
+## Lifecycle and operational policy
+
+The [R08 candidate records](notes/R08.L1.md#11-configuration-without-classroom-rules-in-the-core) cover persistence, device replacement, temporary grants, event retention and draining. Keep deployment and durability independent. Make ownership of borrowed resources, behavior on missing authority, shutdown evidence and restart limitations explicit. No configuration can convert uncertain state into a fresh grant or completed withdrawal.
+
 ## Reuse across workloads
 
 Softiq maps instructor authority and programming priorities to grants and selected surfaces. A meeting may let each participant pin optional peers with no central required view. A produced event may explicitly enroll a mixer and restrict spectators to playback. A remote inspection may require a close-up camera and bidirectional speech with no recorder. Each application supplies its own success criteria. Keep the [reference fixture and comparison rules](MEASUREMENT.md#individual-harm-and-competitive-claims) intact. None of these examples proves an engine API is needed for the business concept.

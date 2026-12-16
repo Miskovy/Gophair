@@ -140,9 +140,21 @@ Carry two refinements into R03, R05, X01 and X02. Verify missing-packet identity
 
 ## D026 · Evidence of useful recovery · 16 December 2026
 
-Proposed for independent review in [R05.L1](notes/R05.L1.md). Follow a verified original gap through extended output identity, repair or refusal, decoder action and useful presentation. Report on-time completion, late display and benefit to future references separately. Preserve misses and the original clocks. [RFC 8834 §6.1](https://www.rfc-editor.org/rfc/rfc8834.html#section-6.1) recognizes decoder repair value. A [pinned receive path](https://github.com/webrtc-mirror/webrtc/blob/3710345e71ad3a7c1f4ed4efef152fd4fc24869a/video/frame_decode_timing.cc#L32-L62) can also skip late work. Feedback alone cannot establish either outcome.
+Originally proposed in [R05.L1](notes/R05.L1.md) and accepted under D027. Follow a verified original gap through extended output identity, repair or refusal, decoder action and useful presentation. Report on-time completion, late display and benefit to future references separately. Preserve misses and the original clocks. [RFC 8834 §6.1](https://www.rfc-editor.org/rfc/rfc8834.html#section-6.1) recognizes decoder repair value. A [pinned receive path](https://github.com/webrtc-mirror/webrtc/blob/3710345e71ad3a7c1f4ed4efef152fd4fc24869a/video/frame_decode_timing.cc#L32-L62) can also skip late work. Feedback alone cannot establish either outcome.
 
 Compare with ordinary bounded repair, omission where permitted and current refresh. Include feedback, discarded work, privacy, receiver observation cost, fresh speech and harm to other destinations. X01 must reject ambiguous or unauthorized recovery through the last send. X02 must show actual useful output under D023. X03 keeps production recipients separate. Revisit if instrumentation changes timing materially, decoder evidence is inaccessible, or simpler controls match the gain. No algorithm, threshold or browser support claim.
+
+## D027 · Recovery review and decoder evidence · 16 December 2026
+
+The maintainer accepted [R05.L1](notes/R05.L1.md) and D026 as research methodology following independent review of the arithmetic, timing, standards, pinned observations and repository consistency. Retain the original hypothetical assumptions. No measurements or capacity claims follow.
+
+Independent inspection of the [WebRTC receive path](notes/R05.L1.md#what-frame-history-can-establish) confirms that extraction can update internal history before submission and a subsequent decode can fail. Require the [eight recovery observations](MEASUREMENT.md#recovery-attribution) across applicable tracks and X01–X03. A history flag or aggregate counter is cheaper to observe but insufficient for per-frame success. Account for observation cost, asynchronous attribution and missing evidence. Revisit the instrumentation if it alters timing or the implementation changes. Preserve D011 validation and all original scoring clocks. No WebRTC defect inferred.
+
+## D028 · Evidence for room operations · 16 December 2026
+
+Proposed for independent review in [R08.L1](notes/R08.L1.md). Separate the logical command, each attempt, authoritative outcome, effective enforcement, verified endpoint behavior, event consumption and resource release. Bind evidence to the session, current authority, admission, generations and revisions. Preserve the original clock and explicitly report unknown outcomes through failure and restart. A [Go HTTP shutdown](https://pkg.go.dev/net/http#Server.Shutdown) does not wait for hijacked connections. A local completion flag or a single delivery receipt cannot establish the whole operation.
+
+Compare embedded and standalone operation under equivalent durability, security and workload promises. Contrast simpler local ownership with stronger recovery mechanisms only for claims they can both support. Include retained history, queue capacity, reconciliation and operational cost. X01 retains P, D and K for exact targets. X02 counts duplicate sessions, unknown intervals and interrupted service honestly. X03 requires explicit processor grants and cleanup evidence. Revisit on conflicting authority, stale effects, missing proofs, disproportionate observation cost or a simpler equivalent control. No API, store, lock, actor, consensus or deployment decision.
 
 ## Adding a decision
 
